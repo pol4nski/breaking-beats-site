@@ -2,37 +2,32 @@ const CHUNK_SIZE = 2 * 1024 * 1024;
 
 const I18N = {
   ca: {
-    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
+    pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
     navArchive: "ARXIU",
     navSessions: "SESSIONS",
-    navContact: "TELEGRAM",
-    heroLead:
-      "Col·lectiu underground i sound system Martin Audio de Reus. Breakbeat, Jungle, Drum & Bass, Acid i Tekno des del 2015.",
+    navContact: "CONTACTE",
     heroBtnRig: "SOUND SYSTEM",
     heroBtnArchive: "ARXIU D'EVENTS",
-    heroBtnTelegram: "GRUP TELEGRAM ↗",
     crewTitle: "Qui som",
     crewIntro:
-      "Breaking Beats neix el 8 d'octubre del 2015 a la sala El Soterrani de Reus. Més d'una dècada muntant festes, portant ritmes trencats i bass culture a sales i espais de Tarragona i arreu, i fent el salt cap a un sound system propi Martin Audio.",
+      "Breaking Beats neix el 8 d'octubre del 2015 a la sala El Soterrani de Reus. Més d'una dècada muntant festes, portant ritmes trencats i cultura de sound system des de Reus, fins a fer el salt cap al nostre propi equip Martin Audio.",
     tagFounder: "01 · FUNDADOR · 2015",
     tagPending: "PENDENT DE COMPLETAR",
     bioPol4nski:
-      "Fundador de Breaking Beats el 2015 al Soterrani de Reus. Després d'una dècada punxant entre el breakbeat, el jungle i la cultura freetekno, actualment enfocat en la producció pròpia i el directe 100% hardware amb dues Korg Electribe i un PO-33.",
+      "Fundador de Breaking Beats el 2015 al Soterrani de Reus. Més d'una dècada darrere els plats movent-se entre el breakbeat, el techno, l'acid i els ritmes trencats.",
     member2Title: "Integrant 2 del col·lectiu",
     member3Title: "Integrant 3 del col·lectiu",
     member4Title: "Integrant 4 del col·lectiu",
     memberPlaceholderStyles: "Estils musicals · Rol al col·lectiu",
     memberPlaceholderBio:
       "Espai reservat per a la teva fitxa: nom d'artista, foto de perfil, bio curta, estils i enllaços (Instagram, SoundCloud, Telegram, web...).",
-    crewFootnote:
-      "<strong>Història compartida:</strong> En els primers anys també va formar part del col·lectiu <strong>Àlex (DJ Slice)</strong>, avui al capdavant del projecte <strong>La Kultural</strong> — sempre respecte i bona ona. I reconeixement a tota la gent i col·lectius de Reus i Tarragona que mantenen viva l'escena underground.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
     rigIntro:
       "Un equip britànic clàssic de cultura club i rave, 100% carregat a trompeta. Dissenyat per treballar amb alta eficiència, pressió real de greus i claredat en mitjos i aguts tant en sales com a l'aire lliure.",
     rigCap1: "Stack Breaking Beats · 2× Martin Audio Blackline H3 sobre 2× subs folded-horn WSX",
-    rigCap2: "Preparació, flightcases i logística d'equip",
+    rigCap2: "Crew Breaking Beats amb el Martin Audio",
     h3Desc:
       "Sistema de 3 vies bi-amplificat, 100% carregat a trompeta (Hybrid®). Projecció controlada i atac directe per a breakbeat, jungle i tekno.",
     wsxDesc:
@@ -47,7 +42,7 @@ const I18N = {
     lblDim: "CONSTRUCCIÓ",
     archiveTitle: "Events i recorregut",
     archiveIntro:
-      "Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
+      "Cartells i moments d'events passats des de la primera festa al Soterrani de Reus (2015) fins a Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
     btnShowAllArchive: "VEURE TOT L'ARXIU (30)",
     btnCollapseArchive: "MOSTRAR MENYS",
     sessionsTitle: "Sessions de la crew",
@@ -55,9 +50,9 @@ const I18N = {
     emptySub:
       "Encara no hi ha sessions penjades. Els membres de la crew podeu pujar MP3/WAV/FLAC o enllaços de SoundCloud, Mixcloud i YouTube directament des d'aquí.",
     btnOpenBooth: "+ PUJAR PRIMERA SESSIÓ",
-    contactTitle: "Canal de Telegram i xarxes",
+    contactTitle: "Contacte i xarxes",
     contactIntro:
-      "Per a festes, col·laboracions, lloguer o consulta del sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.",
+      "Per a festes, col·laboracions o consultes sobre el sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.",
     tgLabel: "GRUP DE TELEGRAM · BREAKING BEATS",
     adminTitle: "Pujar sessió",
     adminHint:
@@ -79,37 +74,32 @@ const I18N = {
     pause: "PAUSA",
   },
   es: {
-    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
+    pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
     navArchive: "ARCHIVO",
     navSessions: "SESIONES",
-    navContact: "TELEGRAM",
-    heroLead:
-      "Colectivo underground y sound system Martin Audio de Reus. Breakbeat, Jungle, Drum & Bass, Acid y Tekno desde 2015.",
+    navContact: "CONTACTO",
     heroBtnRig: "SOUND SYSTEM",
     heroBtnArchive: "ARCHIVO DE EVENTOS",
-    heroBtnTelegram: "GRUPO TELEGRAM ↗",
     crewTitle: "Quiénes somos",
     crewIntro:
-      "Breaking Beats nace el 8 de octubre de 2015 en la sala El Soterrani de Reus. Más de una década montando fiestas, llevando ritmos rotos y bass culture a salas y espacios de Tarragona y fuera, dando el paso hacia un sound system propio Martin Audio.",
+      "Breaking Beats nace el 8 de octubre de 2015 en la sala El Soterrani de Reus. Más de una década montando fiestas, llevando ritmos rotos y cultura de sound system desde Reus, hasta dar el paso hacia nuestro propio equipo Martin Audio.",
     tagFounder: "01 · FUNDADOR · 2015",
     tagPending: "PENDIENTE DE COMPLETAR",
     bioPol4nski:
-      "Fundador de Breaking Beats en 2015 en El Soterrani de Reus. Tras una década pinchando entre breakbeat, jungle y cultura freetekno, actualmente enfocado en producción propia y directo 100% hardware con dos Korg Electribe y un PO-33.",
+      "Fundador de Breaking Beats en 2015 en El Soterrani de Reus. Más de una década tras los platos moviéndose entre el breakbeat, el techno, el acid y los ritmos rotos.",
     member2Title: "Integrante 2 del colectivo",
     member3Title: "Integrante 3 del colectivo",
     member4Title: "Integrante 4 del colectivo",
     memberPlaceholderStyles: "Estilos musicales · Rol en el colectivo",
     memberPlaceholderBio:
       "Espacio reservado para tu ficha: nombre de artista, foto de perfil, bio corta, estilos y enlaces (Instagram, SoundCloud, Telegram, web...).",
-    crewFootnote:
-      "<strong>Historia compartida:</strong> En los primeros años también formó parte del colectivo <strong>Àlex (DJ Slice)</strong>, hoy al frente del proyecto <strong>La Kultural</strong> — siempre respeto y buena onda. Y reconocimiento a toda la gente y colectivos de Reus y Tarragona que mantienen viva la escena underground.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
     rigIntro:
       "Un equipo británico clásico de cultura club y rave, 100% cargado a bocina. Diseñado para trabajar con alta eficiencia, presión real de graves y claridad en medios y agudos tanto en sala como al aire libre.",
     rigCap1: "Stack Breaking Beats · 2× Martin Audio Blackline H3 sobre 2× subs folded-horn WSX",
-    rigCap2: "Preparación, flightcases y logística de equipo",
+    rigCap2: "Crew Breaking Beats con el Martin Audio",
     h3Desc:
       "Sistema de 3 vías bi-amplificado, 100% cargado a bocina (Hybrid®). Proyección controlada y pegada directa para breakbeat, jungle y tekno.",
     wsxDesc:
@@ -124,7 +114,7 @@ const I18N = {
     lblDim: "CONSTRUCCIÓN",
     archiveTitle: "Eventos y recorrido",
     archiveIntro:
-      "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani (2015) hasta Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
+      "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani de Reus (2015) hasta Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
     btnShowAllArchive: "VER TODO EL ARCHIVO (30)",
     btnCollapseArchive: "MOSTRAR MENOS",
     sessionsTitle: "Sesiones de la crew",
@@ -132,9 +122,9 @@ const I18N = {
     emptySub:
       "Todavía no hay sesiones publicadas. Los miembros de la crew podéis subir MP3/WAV/FLAC o enlaces de SoundCloud, Mixcloud y YouTube directamente desde aquí.",
     btnOpenBooth: "+ SUBIR PRIMERA SESIÓN",
-    contactTitle: "Canal de Telegram y redes",
+    contactTitle: "Contacto y redes",
     contactIntro:
-      "Para fiestas, colaboraciones, alquiler o consultas sobre el sound system Martin Audio, escríbenos directamente al grupo de Telegram del colectivo.",
+      "Para fiestas, colaboraciones o consultas sobre el sound system Martin Audio, escríbenos directamente al grupo de Telegram del colectivo.",
     tgLabel: "GRUPO DE TELEGRAM · BREAKING BEATS",
     adminTitle: "Subir sesión",
     adminHint:
@@ -156,37 +146,32 @@ const I18N = {
     pause: "PAUSA",
   },
   en: {
-    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
+    pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
     navArchive: "ARCHIVE",
     navSessions: "SESSIONS",
-    navContact: "TELEGRAM",
-    heroLead:
-      "Underground collective and Martin Audio sound system from Reus. Breakbeat, Jungle, Drum & Bass, Acid, and Tekno since 2015.",
+    navContact: "CONTACT",
     heroBtnRig: "SOUND SYSTEM",
     heroBtnArchive: "EVENT ARCHIVE",
-    heroBtnTelegram: "TELEGRAM GROUP ↗",
     crewTitle: "Who we are",
     crewIntro:
-      "Breaking Beats started on October 8, 2015 at El Soterrani in Reus. Over a decade of throwing underground parties, pushing broken beats and bass culture across Tarragona and beyond, and stepping up to our own Martin Audio sound system.",
+      "Breaking Beats started on October 8, 2015 at El Soterrani in Reus. Over a decade of throwing underground nights, pushing broken beats and sound system culture from Reus, stepping up to our own Martin Audio rig.",
     tagFounder: "01 · FOUNDER · 2015",
     tagPending: "OPEN SLOT",
     bioPol4nski:
-      "Founded Breaking Beats in 2015 at El Soterrani in Reus. After a decade DJing across breakbeat, jungle, and freetekno culture, now focused on original production and 100% hardware live sets with two Korg Electribes and a PO-33.",
+      "Founder of Breaking Beats in 2015 at El Soterrani in Reus. Over a decade behind the decks moving through breakbeat, techno, acid, and broken beats.",
     member2Title: "Collective Member 2",
     member3Title: "Collective Member 3",
     member4Title: "Collective Member 4",
     memberPlaceholderStyles: "Musical styles · Role in the crew",
     memberPlaceholderBio:
       "Reserved profile slot: artist name, profile photo, short bio, styles, and links (Instagram, SoundCloud, Telegram, website...).",
-    crewFootnote:
-      "<strong>Shared history:</strong> In the early years <strong>Àlex (DJ Slice)</strong> was also part of the crew before founding his own project, <strong>La Kultural</strong> — always full respect. Huge respect as well to everyone across Reus and Tarragona keeping the underground alive.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
     rigIntro:
       "A classic British club and rave horn-loaded rig. Built for high efficiency, physical low-end pressure, and crisp mid-high projection indoors and outdoors.",
     rigCap1: "Breaking Beats Stack · 2× Martin Audio Blackline H3 over 2× WSX folded-horn subs",
-    rigCap2: "Rig prep, flightcases, and crew logistics",
+    rigCap2: "Breaking Beats crew with the Martin Audio rig",
     h3Desc:
       "Three-way bi-amplified, fully horn-loaded Hybrid® system. Controlled throw and raw punch tailored for breakbeat, jungle, and tekno.",
     wsxDesc:
@@ -201,7 +186,7 @@ const I18N = {
     lblDim: "BUILD",
     archiveTitle: "Past events & archive",
     archiveIntro:
-      "Flyers and snapshots from past nights — from the first El Soterrani session (2015) to Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
+      "Flyers and snapshots from past nights — from the first El Soterrani session in Reus (2015) to Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
     btnShowAllArchive: "VIEW FULL ARCHIVE (30)",
     btnCollapseArchive: "SHOW LESS",
     sessionsTitle: "Crew sessions",
@@ -209,7 +194,7 @@ const I18N = {
     emptySub:
       "No crew sessions published yet. Crew members can upload MP3/WAV/FLAC files or paste SoundCloud, Mixcloud, and YouTube links directly here.",
     btnOpenBooth: "+ UPLOAD FIRST SESSION",
-    contactTitle: "Telegram group & links",
+    contactTitle: "Contact & links",
     contactIntro:
       "For bookings, collaborations, or inquiries about the Martin Audio sound system, reach out directly through the Breaking Beats Telegram group.",
     tgLabel: "TELEGRAM GROUP · BREAKING BEATS",

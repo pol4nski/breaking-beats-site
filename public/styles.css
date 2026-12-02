@@ -232,11 +232,33 @@ img { max-width: 100%; display: block; }
   height: auto;
 }
 
-.hero-lead {
-  max-width: 580px;
+.hero-ig-bio {
   margin: 0 0 26px;
-  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-ig-bio p {
+  margin: 0;
+  font-size: 0.96rem;
   color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.hero-ig-styles {
+  font-family: var(--font-mono);
+  font-size: 0.8rem !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase;
+  color: var(--text) !important;
+}
+
+.rig-sub-fig img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 45%;
 }
 
 .hero-links {
