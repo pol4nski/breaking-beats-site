@@ -16,16 +16,16 @@ const I18N = {
     crewTitle: "Qui som",
     crewIntro:
       "Breaking Beats neix el 8 d'octubre del 2015 a la sala El Soterrani de Reus. Més d'una dècada muntant festes, portant ritmes trencats i bass culture a sales i espais de Tarragona i arreu, i fent el salt cap a un sound system propi Martin Audio.",
-    tagFounder: "FUNDADOR · 2015",
-    tagCofounder: "DES DEL DIA 1",
+    tagFounder: "01 · FUNDADOR · 2015",
+    tagPending: "PENDENT DE COMPLETAR",
     bioPol4nski:
-      "Impulsor del col·lectiu des de la primera nit al Soterrani. Actualment enfocat en la producció pròpia i el directe 100% hardware amb Electribe i PO-33.",
-    bioPardo:
-      "Part del projecte des dels inicis al Soterrani el 2015. Clau en cabina, organització de nits i muntatge de l'equip de so.",
-    bioBurlo:
-      "Resident del col·lectiu i peça fonamental del sound system, portant pressió de greus i selecció directa a cada sessió.",
-    bioSignal:
-      "Ritmes trencats, jungle i tècnica d'equip, formant part del nucli actiu que fa girar el col·lectiu i el Martin Audio.",
+      "Fundador de Breaking Beats el 2015 al Soterrani de Reus. Després d'una dècada punxant entre el breakbeat, el jungle i la cultura freetekno, actualment enfocat en la producció pròpia i el directe 100% hardware amb dues Korg Electribe i un PO-33.",
+    member2Title: "Integrant 2 del col·lectiu",
+    member3Title: "Integrant 3 del col·lectiu",
+    member4Title: "Integrant 4 del col·lectiu",
+    memberPlaceholderStyles: "Estils musicals · Rol al col·lectiu",
+    memberPlaceholderBio:
+      "Espai reservat per a la teva fitxa: nom d'artista, foto de perfil, bio curta, estils i enllaços (Instagram, SoundCloud, Telegram, web...).",
     crewFootnote:
       "<strong>Història compartida:</strong> En els primers anys també va formar part del col·lectiu <strong>Àlex (DJ Slice)</strong>, avui al capdavant del projecte <strong>La Kultural</strong> — sempre respecte i bona ona. I reconeixement a tota la gent i col·lectius de Reus i Tarragona que mantenen viva l'escena underground.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
@@ -93,16 +93,16 @@ const I18N = {
     crewTitle: "Quiénes somos",
     crewIntro:
       "Breaking Beats nace el 8 de octubre de 2015 en la sala El Soterrani de Reus. Más de una década montando fiestas, llevando ritmos rotos y bass culture a salas y espacios de Tarragona y fuera, dando el paso hacia un sound system propio Martin Audio.",
-    tagFounder: "FUNDADOR · 2015",
-    tagCofounder: "DESDE EL DÍA 1",
+    tagFounder: "01 · FUNDADOR · 2015",
+    tagPending: "PENDIENTE DE COMPLETAR",
     bioPol4nski:
-      "Impulsor del colectivo desde la primera noche en El Soterrani. Actualmente enfocado en la producción propia y el directo 100% hardware con Electribe y PO-33.",
-    bioPardo:
-      "Parte del proyecto desde los inicios en El Soterrani en 2015. Clave en cabina, organización de noches y montaje del equipo de sonido.",
-    bioBurlo:
-      "Residente del colectivo y pieza clave del sound system, aportando presión de graves y selección directa en cada sesión.",
-    bioSignal:
-      "Ritmos rotos, jungle y técnica de equipo, formando parte del núcleo activo que mueve el colectivo y el Martin Audio.",
+      "Fundador de Breaking Beats en 2015 en El Soterrani de Reus. Tras una década pinchando entre breakbeat, jungle y cultura freetekno, actualmente enfocado en producción propia y directo 100% hardware con dos Korg Electribe y un PO-33.",
+    member2Title: "Integrante 2 del colectivo",
+    member3Title: "Integrante 3 del colectivo",
+    member4Title: "Integrante 4 del colectivo",
+    memberPlaceholderStyles: "Estilos musicales · Rol en el colectivo",
+    memberPlaceholderBio:
+      "Espacio reservado para tu ficha: nombre de artista, foto de perfil, bio corta, estilos y enlaces (Instagram, SoundCloud, Telegram, web...).",
     crewFootnote:
       "<strong>Historia compartida:</strong> En los primeros años también formó parte del colectivo <strong>Àlex (DJ Slice)</strong>, hoy al frente del proyecto <strong>La Kultural</strong> — siempre respeto y buena onda. Y reconocimiento a toda la gente y colectivos de Reus y Tarragona que mantienen viva la escena underground.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
@@ -170,16 +170,16 @@ const I18N = {
     crewTitle: "Who we are",
     crewIntro:
       "Breaking Beats started on October 8, 2015 at El Soterrani in Reus. Over a decade of throwing underground parties, pushing broken beats and bass culture across Tarragona and beyond, and stepping up to our own Martin Audio sound system.",
-    tagFounder: "FOUNDER · 2015",
-    tagCofounder: "DAY ONE",
+    tagFounder: "01 · FOUNDER · 2015",
+    tagPending: "OPEN SLOT",
     bioPol4nski:
-      "Started the collective at El Soterrani in 2015. Currently focused on original production and 100% hardware live sets with Electribe and PO-33.",
-    bioPardo:
-      "Part of the crew since day one at El Soterrani in 2015. Key behind the decks, organizing nights, and setting up the sound system.",
-    bioBurlo:
-      "Collective resident and core part of the sound system crew, bringing heavy bass pressure and tight selection to every session.",
-    bioSignal:
-      "Broken beats, jungle, and technical rig work — a core pillar of Breaking Beats and the Martin Audio stack.",
+      "Founded Breaking Beats in 2015 at El Soterrani in Reus. After a decade DJing across breakbeat, jungle, and freetekno culture, now focused on original production and 100% hardware live sets with two Korg Electribes and a PO-33.",
+    member2Title: "Collective Member 2",
+    member3Title: "Collective Member 3",
+    member4Title: "Collective Member 4",
+    memberPlaceholderStyles: "Musical styles · Role in the crew",
+    memberPlaceholderBio:
+      "Reserved profile slot: artist name, profile photo, short bio, styles, and links (Instagram, SoundCloud, Telegram, website...).",
     crewFootnote:
       "<strong>Shared history:</strong> In the early years <strong>Àlex (DJ Slice)</strong> was also part of the crew before founding his own project, <strong>La Kultural</strong> — always full respect. Huge respect as well to everyone across Reus and Tarragona keeping the underground alive.",
     rigTitle: "Martin Audio · Blackline H3 + WSX",
