@@ -2,77 +2,64 @@ const CHUNK_SIZE = 2 * 1024 * 1024;
 
 const I18N = {
   ca: {
-    pageTitle: "Breaking Beats — Reus Sound System Culture",
-    navRig: "SOUND SYSTEM",
+    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
     navCrew: "CREW",
-    navSessions: "SESSIONS",
+    navRig: "SOUND SYSTEM",
     navArchive: "ARXIU",
-    navContact: "CONTACTE",
-    btnBooth: "CABINA",
-    btnBoothOpen: "CABINA ●",
-    heroTagline:
-      "Col·lectiu underground i cultura de sound system a Reus. Breakbeat, Jungle, Techno i Tribe amb equip propi Martin Audio.",
-    heroBtnSessions: "ESCOLTAR SESSIONS",
-    heroBtnRig: "VEURE EL SOUND SYSTEM",
-    rigTitle: "Equip propi Martin Audio",
-    rigLead:
-      "Un sound system pensat per sonar fort, net i amb pegada. Carregar caixes, cablejar i ajustar la sala fins que els greus es notin de debò.",
-    rigCapMain: "Stack Martin Audio · Breaking Beats Sound System",
-    rigCapSub: "Muntatge, flightcases i preparació de l'equip",
-    specSystem: "EQUIP",
-    specStyles: "ESTILS",
-    specOrigin: "ORIGEN",
-    specMode: "FILOSOFIA",
-    specModeVal: "Autogestió · Cultura Sound System",
-    crewTitle: "El col·lectiu",
-    crewLead:
-      "Quatre membres en actiu, moltes nits compartides i un munt d'aprenentatge des d'aquell primer dijous del 2015.",
-    rolePol4nski: "Fundador · Breakbeat / Techno / Acid",
-    descPol4nski:
-      "Impulsor de la idea original el 2015 al Soterrani. Digital, directes amb iPad i 140 BPM com a casa base.",
-    rolePardo: "Des del dia 1 · Sound System & Selector",
-    descPardo:
-      "Present des del primer moment al Soterrani el 2015, empenyent el projecte i les festes des de l'inici.",
-    roleBurlo: "Crew · Resident & Sound System",
-    descBurlo:
-      "Energia en cabina i implicació total en l'equip, portant el so del col·lectiu a cada festa.",
-    roleSignal: "Èric GBN · Crew & Sound System",
-    descSignal:
-      "Ritmes trencats, pressió de greus i part clau de l'equip actual de Breaking Beats.",
-    crewNote:
-      "<strong>Menció especial:</strong> En els inicis també en va formar part <strong>Àlex (DJ Slice)</strong>, que més endavant va crear el seu propi projecte, <strong>La Kultural</strong> — sempre bon rotllo i respecte. I tot el respecte a la resta de gent i col·lectius de Reus, Tarragona i arreu que fan créixer l'escena cada cap de setmana.",
-    sessionsTitle: "Arxiu de sessions",
-    sessionsLead: "Sets de la crew, gravacions de festes i seleccions directes del col·lectiu.",
+    navSessions: "SESSIONS",
+    navContact: "TELEGRAM",
+    heroLead:
+      "Col·lectiu underground i sound system Martin Audio de Reus. Breakbeat, Jungle, Drum & Bass, Acid i Tekno des del 2015.",
+    heroBtnRig: "SOUND SYSTEM",
+    heroBtnArchive: "ARXIU D'EVENTS",
+    heroBtnTelegram: "GRUP TELEGRAM ↗",
+    crewTitle: "Qui som",
+    crewIntro:
+      "Breaking Beats neix el 8 d'octubre del 2015 a la sala El Soterrani de Reus. Més d'una dècada muntant festes, portant ritmes trencats i bass culture a sales i espais de Tarragona i arreu, i fent el salt cap a un sound system propi Martin Audio.",
+    tagFounder: "FUNDADOR · 2015",
+    tagCofounder: "DES DEL DIA 1",
+    bioPol4nski:
+      "Impulsor del col·lectiu des de la primera nit al Soterrani. Actualment enfocat en la producció pròpia i el directe 100% hardware amb Electribe i PO-33.",
+    bioPardo:
+      "Part del projecte des dels inicis al Soterrani el 2015. Clau en cabina, organització de nits i muntatge de l'equip de so.",
+    bioBurlo:
+      "Resident del col·lectiu i peça fonamental del sound system, portant pressió de greus i selecció directa a cada sessió.",
+    bioSignal:
+      "Ritmes trencats, jungle i tècnica d'equip, formant part del nucli actiu que fa girar el col·lectiu i el Martin Audio.",
+    crewFootnote:
+      "<strong>Història compartida:</strong> En els primers anys també va formar part del col·lectiu <strong>Àlex (DJ Slice)</strong>, avui al capdavant del projecte <strong>La Kultural</strong> — sempre respecte i bona ona. I reconeixement a tota la gent i col·lectius de Reus i Tarragona que mantenen viva l'escena underground.",
+    rigTitle: "Martin Audio · Blackline H3 + WSX",
+    rigIntro:
+      "Un equip britànic clàssic de cultura club i rave, 100% carregat a trompeta. Dissenyat per treballar amb alta eficiència, pressió real de greus i claredat en mitjos i aguts tant en sales com a l'aire lliure.",
+    rigCap1: "Stack Breaking Beats · 2× Martin Audio Blackline H3 sobre 2× subs folded-horn WSX",
+    rigCap2: "Preparació, flightcases i logística d'equip",
+    h3Desc:
+      "Sistema de 3 vies bi-amplificat, 100% carregat a trompeta (Hybrid®). Projecció controlada i atac directe per a breakbeat, jungle i tekno.",
+    wsxDesc:
+      "Subgreu de trompeta plegada hiperbòlica (2,1 m de recorregut acústic) en contraxapat de bedoll. Subgreu físic i profund pensat per treballar en bloc sota els H3.",
+    lblConfig: "CONFIGURACIÓ",
+    h3Config: "3 vies bi-amp · Fully horn-loaded",
+    wsxConfig: "Trompeta plegada hiperbòlica (folded horn)",
+    lblFreq: "RESPOSTA",
+    lblPower: "POTÈNCIA",
+    lblSpl: "SENSIBILITAT / SPL",
+    lblDisp: "DISPERSIÓ",
+    lblDim: "CONSTRUCCIÓ",
+    archiveTitle: "Events i recorregut",
+    archiveIntro:
+      "Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, Sala Golfus, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
+    sessionsTitle: "Sessions de la crew",
     btnUpload: "+ PUJAR SESSIÓ",
-    filterAll: "TOT",
-    filterDirect: "ÀUDIO DIRECTE",
-    filterExternal: "EXTERN",
-    emptyTitle: "Encara no hi ha sessions penjades al col·lectiu.",
     emptySub:
-      "Els membres de la crew podeu entrar a Cabina per pujar MP3/WAV/FLAC directament a Netlify Blobs o enllaçar sessions de SoundCloud, Mixcloud i YouTube.",
-    btnOpenBooth: "OBRIR CABINA ADMIN",
-    archiveTitle: "Des del 08.10.2015",
-    archiveLead:
-      "Cartells, adhesius al carrer, cabines i l'evolució del projecte des de la primera nit al Soterrani de Reus.",
-    gal1: "08.10.2015 · Primer cartell i primer logo al Soterrani (Reus)",
-    gal2: "Adhesius de Breaking Beats al carrer",
-    gal3: "Directe en cabina · So en brut",
-    contactTitle: "Festes, col·laboracions i sound system",
-    contactLead:
-      "Si vols muntar una nit, portar el col·lectiu o parlar de l'equip de so, escriu-nos directament per aquí o per Instagram.",
-    lblName: "NOM / COL·LECTIU",
-    lblEmail: "CORREU",
-    lblType: "MOTIU",
-    lblDate: "DATA I LLOC",
-    lblMsg: "MISSATGE",
-    optCrew: "Booking Col·lectiu",
-    optRig: "Sound System Martin Audio",
-    optParty: "Col·laboració / Festa",
-    optOther: "Altres",
-    btnSend: "ENVIAR",
-    adminTitle: "Cabina de sessions",
+      "Encara no hi ha sessions penjades. Els membres de la crew podeu pujar MP3/WAV/FLAC o enllaços de SoundCloud, Mixcloud i YouTube directament des d'aquí.",
+    btnOpenBooth: "+ PUJAR PRIMERA SESSIÓ",
+    contactTitle: "Canal de Telegram i xarxes",
+    contactIntro:
+      "Per a festes, col·laboracions, lloguer o consulta del sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.",
+    tgLabel: "GRUP DE TELEGRAM · BREAKING BEATS",
+    adminTitle: "Pujar sessió",
     adminHint:
-      "Contrasenya de la crew per pujar sessions en MP3/WAV/M4A/OGG/FLAC a Netlify Blobs o enllaços externs.",
+      "Introdueix la contrasenya de la crew per pujar sessions en MP3/WAV/M4A/OGG/FLAC o enllaços de SoundCloud, Mixcloud i YouTube.",
     lblPass: "CONTRASENYA",
     btnUnlock: "ENTRAR",
     adminOpen: "CABINA OBERTA",
@@ -80,93 +67,74 @@ const I18N = {
     tabDirect: "ÀUDIO DIRECTE",
     tabExternal: "ENLLAÇ EXTERN",
     dropTitle: "ARROSSEGA O TRIA L'ÀUDIO",
-    dropSub: "MP3 · WAV · M4A · OGG · FLAC",
     lblSessTitle: "TÍTOL *",
     lblGenre: "ESTIL",
     lblArtist: "ARTISTA / FESTA",
     lblSessDate: "DATA",
-    lblDur: "DURADA",
-    lblCover: "PORTADA (OPCIONAL)",
-    lblNotes: "NOTES",
+    lblNotes: "NOTES (OPCIONAL)",
     btnPublish: "PUBLICAR SESSIÓ",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSA",
-    sending: "Enviant...",
-    sentOk: "Missatge rebut.",
-    sentErr: "Error en enviar.",
   },
   es: {
-    pageTitle: "Breaking Beats — Reus Sound System Culture",
-    navRig: "SOUND SYSTEM",
+    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
     navCrew: "CREW",
-    navSessions: "SESIONES",
+    navRig: "SOUND SYSTEM",
     navArchive: "ARCHIVO",
-    navContact: "CONTACTO",
-    btnBooth: "CABINA",
-    btnBoothOpen: "CABINA ●",
-    heroTagline:
-      "Colectivo underground y cultura de sound system en Reus. Breakbeat, Jungle, Techno y Tribe con equipo propio Martin Audio.",
-    heroBtnSessions: "ESCUCHAR SESIONES",
-    heroBtnRig: "VER EL SOUND SYSTEM",
-    rigTitle: "Equipo propio Martin Audio",
-    rigLead:
-      "Un sound system hecho para sonar fuerte, limpio y con pegada. Cargar cajas, cablear y ajustar la sala hasta que los graves se sientan de verdad.",
-    rigCapMain: "Stack Martin Audio · Breaking Beats Sound System",
-    rigCapSub: "Montaje, flightcases y preparación del equipo",
-    specSystem: "EQUIPO",
-    specStyles: "ESTILOS",
-    specOrigin: "ORIGEN",
-    specMode: "FILOSOFÍA",
-    specModeVal: "Autogestión · Cultura Sound System",
-    crewTitle: "El colectivo",
-    crewLead:
-      "Cuatro miembros en activo, muchas noches compartidas y mucho aprendizaje desde aquel primer jueves de 2015.",
-    rolePol4nski: "Fundador · Breakbeat / Techno / Acid",
-    descPol4nski:
-      "Impulsor de la idea original en 2015 en El Soterrani. Digital, directos con iPad y 140 BPM como base.",
-    rolePardo: "Desde el día 1 · Sound System & Selector",
-    descPardo:
-      "Presente desde el primer día en El Soterrani en 2015, empujando el proyecto y las fiestas desde el inicio.",
-    roleBurlo: "Crew · Resident & Sound System",
-    descBurlo:
-      "Energía en cabina e implicación total en el equipo, llevando el sonido del colectivo a cada fiesta.",
-    roleSignal: "Èric GBN · Crew & Sound System",
-    descSignal:
-      "Ritmos rotos, presión de graves y pieza clave del equipo actual de Breaking Beats.",
-    crewNote:
-      "<strong>Mención especial:</strong> En los inicios también formó parte <strong>Àlex (DJ Slice)</strong>, que más adelante creó su propio proyecto, <strong>La Kultural</strong> — siempre buen rollo y respeto. Y todo el respeto al resto de gente y colectivos de Reus, Tarragona y otros sitios que mantienen viva la escena.",
-    sessionsTitle: "Archivo de sesiones",
-    sessionsLead: "Sets de la crew, grabaciones de fiestas y selecciones del colectivo.",
+    navSessions: "SESIONES",
+    navContact: "TELEGRAM",
+    heroLead:
+      "Colectivo underground y sound system Martin Audio de Reus. Breakbeat, Jungle, Drum & Bass, Acid y Tekno desde 2015.",
+    heroBtnRig: "SOUND SYSTEM",
+    heroBtnArchive: "ARCHIVO DE EVENTOS",
+    heroBtnTelegram: "GRUPO TELEGRAM ↗",
+    crewTitle: "Quiénes somos",
+    crewIntro:
+      "Breaking Beats nace el 8 de octubre de 2015 en la sala El Soterrani de Reus. Más de una década montando fiestas, llevando ritmos rotos y bass culture a salas y espacios de Tarragona y fuera, dando el paso hacia un sound system propio Martin Audio.",
+    tagFounder: "FUNDADOR · 2015",
+    tagCofounder: "DESDE EL DÍA 1",
+    bioPol4nski:
+      "Impulsor del colectivo desde la primera noche en El Soterrani. Actualmente enfocado en la producción propia y el directo 100% hardware con Electribe y PO-33.",
+    bioPardo:
+      "Parte del proyecto desde los inicios en El Soterrani en 2015. Clave en cabina, organización de noches y montaje del equipo de sonido.",
+    bioBurlo:
+      "Residente del colectivo y pieza clave del sound system, aportando presión de graves y selección directa en cada sesión.",
+    bioSignal:
+      "Ritmos rotos, jungle y técnica de equipo, formando parte del núcleo activo que mueve el colectivo y el Martin Audio.",
+    crewFootnote:
+      "<strong>Historia compartida:</strong> En los primeros años también formó parte del colectivo <strong>Àlex (DJ Slice)</strong>, hoy al frente del proyecto <strong>La Kultural</strong> — siempre respeto y buena onda. Y reconocimiento a toda la gente y colectivos de Reus y Tarragona que mantienen viva la escena underground.",
+    rigTitle: "Martin Audio · Blackline H3 + WSX",
+    rigIntro:
+      "Un equipo británico clásico de cultura club y rave, 100% cargado a bocina. Diseñado para trabajar con alta eficiencia, presión real de graves y claridad en medios y agudos tanto en sala como al aire libre.",
+    rigCap1: "Stack Breaking Beats · 2× Martin Audio Blackline H3 sobre 2× subs folded-horn WSX",
+    rigCap2: "Preparación, flightcases y logística de equipo",
+    h3Desc:
+      "Sistema de 3 vías bi-amplificado, 100% cargado a bocina (Hybrid®). Proyección controlada y pegada directa para breakbeat, jungle y tekno.",
+    wsxDesc:
+      "Subgrave de bocina plegada hiperbólica (2,1 m de recorrido acústico) en contrachapado de abedul. Grave físico y profundo pensado para trabajar en bloque bajo los H3.",
+    lblConfig: "CONFIGURACIÓN",
+    h3Config: "3 vías bi-amp · Fully horn-loaded",
+    wsxConfig: "Bocina plegada hiperbólica (folded horn)",
+    lblFreq: "RESPUESTA",
+    lblPower: "POTENCIA",
+    lblSpl: "SENSIBILIDAD / SPL",
+    lblDisp: "DISPERSIÓN",
+    lblDim: "CONSTRUCCIÓN",
+    archiveTitle: "Eventos y recorrido",
+    archiveIntro:
+      "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani (2015) hasta Lo Submarino, Sala Golfus, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
+    sessionsTitle: "Sesiones de la crew",
     btnUpload: "+ SUBIR SESIÓN",
-    filterAll: "TODO",
-    filterDirect: "AUDIO DIRECTO",
-    filterExternal: "EXTERNO",
-    emptyTitle: "Todavía no hay sesiones subidas al colectivo.",
     emptySub:
-      "Los miembros de la crew podéis entrar en Cabina para subir MP3/WAV/FLAC directamente a Netlify Blobs o enlazar SoundCloud, Mixcloud y YouTube.",
-    btnOpenBooth: "ABRIR CABINA ADMIN",
-    archiveTitle: "Desde el 08.10.2015",
-    archiveLead:
-      "Carteles, pegatinas en la calle, cabinas y la evolución del proyecto desde la primera noche en El Soterrani de Reus.",
-    gal1: "08.10.2015 · Primer cartel y primer logo en El Soterrani (Reus)",
-    gal2: "Pegatinas de Breaking Beats en la calle",
-    gal3: "Directo en cabina · Sonido crudo",
-    contactTitle: "Fiestas, colaboraciones y sound system",
-    contactLead:
-      "Si quieres montar una noche, traer al colectivo o hablar del equipo de sonido, escríbenos por aquí o por Instagram.",
-    lblName: "NOMBRE / COLECTIVO",
-    lblEmail: "CORREO",
-    lblType: "MOTIVO",
-    lblDate: "FECHA Y LUGAR",
-    lblMsg: "MENSAJE",
-    optCrew: "Booking Colectivo",
-    optRig: "Sound System Martin Audio",
-    optParty: "Colaboración / Fiesta",
-    optOther: "Otros",
-    btnSend: "ENVIAR",
-    adminTitle: "Cabina de sesiones",
+      "Todavía no hay sesiones publicadas. Los miembros de la crew podéis subir MP3/WAV/FLAC o enlaces de SoundCloud, Mixcloud y YouTube directamente desde aquí.",
+    btnOpenBooth: "+ SUBIR PRIMERA SESIÓN",
+    contactTitle: "Canal de Telegram y redes",
+    contactIntro:
+      "Para fiestas, colaboraciones, alquiler o consultas sobre el sound system Martin Audio, escríbenos directamente al grupo de Telegram del colectivo.",
+    tgLabel: "GRUPO DE TELEGRAM · BREAKING BEATS",
+    adminTitle: "Subir sesión",
     adminHint:
-      "Contraseña de la crew para subir sesiones MP3/WAV/M4A/OGG/FLAC a Netlify Blobs o enlaces externos.",
+      "Introduce la contraseña de la crew para subir sesiones en MP3/WAV/M4A/OGG/FLAC o enlaces de SoundCloud, Mixcloud y YouTube.",
     lblPass: "CONTRASEÑA",
     btnUnlock: "ENTRAR",
     adminOpen: "CABINA ABIERTA",
@@ -174,93 +142,74 @@ const I18N = {
     tabDirect: "AUDIO DIRECTO",
     tabExternal: "ENLACE EXTERNO",
     dropTitle: "ARRASTRA O ELIGE EL AUDIO",
-    dropSub: "MP3 · WAV · M4A · OGG · FLAC",
     lblSessTitle: "TÍTULO *",
     lblGenre: "ESTILO",
     lblArtist: "ARTISTA / FIESTA",
     lblSessDate: "FECHA",
-    lblDur: "DURACIÓN",
-    lblCover: "PORTADA (OPCIONAL)",
-    lblNotes: "NOTAS",
+    lblNotes: "NOTAS (OPCIONAL)",
     btnPublish: "PUBLICAR SESIÓN",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSA",
-    sending: "Enviando...",
-    sentOk: "Mensaje recibido.",
-    sentErr: "Error al enviar.",
   },
   en: {
-    pageTitle: "Breaking Beats — Reus Sound System Culture",
-    navRig: "SOUND SYSTEM",
+    pageTitle: "Breaking Beats — Reus Sound System · Martin Audio",
     navCrew: "CREW",
-    navSessions: "SESSIONS",
+    navRig: "SOUND SYSTEM",
     navArchive: "ARCHIVE",
-    navContact: "CONTACT",
-    btnBooth: "BOOTH",
-    btnBoothOpen: "BOOTH ●",
-    heroTagline:
-      "Underground collective and sound system culture from Reus. Breakbeat, Jungle, Techno, and Tribe powered by our own Martin Audio rig.",
-    heroBtnSessions: "LISTEN TO SESSIONS",
-    heroBtnRig: "SEE THE SOUND SYSTEM",
-    rigTitle: "Martin Audio Sound System",
-    rigLead:
-      "Built to play loud, clean, and punchy. Loading boxes, wiring up, and tuning the room until the bass hits properly.",
-    rigCapMain: "Martin Audio Stack · Breaking Beats Sound System",
-    rigCapSub: "Rig setup, flightcases, and prep",
-    specSystem: "RIG",
-    specStyles: "STYLES",
-    specOrigin: "ORIGIN",
-    specMode: "ETHOS",
-    specModeVal: "Independent · Sound System Culture",
-    crewTitle: "The Crew",
-    crewLead:
-      "Four active members, plenty of late nights, and a lot of learning since that first Thursday in 2015.",
-    rolePol4nski: "Founder · Breakbeat / Techno / Acid",
-    descPol4nski:
-      "Started the project back in 2015 at El Soterrani. Digital booth, iPad live setups, and 140 BPM at the core.",
-    rolePardo: "Day One · Sound System & Selector",
-    descPardo:
-      "In from the very first night at El Soterrani in 2015, pushing the collective and its nights forward.",
-    roleBurlo: "Crew · Resident & Sound System",
-    descBurlo:
-      "Booth energy and hands-on dedication to the rig, bringing the collective sound to every floor.",
-    roleSignal: "Èric GBN · Crew & Sound System",
-    descSignal:
-      "Broken beats, low-end weight, and a core part of Breaking Beats today.",
-    crewNote:
-      "<strong>Shoutout:</strong> Early on <strong>Àlex (DJ Slice)</strong> was also part of the journey before launching his own project, <strong>La Kultural</strong> — always good vibes and respect. Full respect to everyone in Reus, Tarragona, and beyond who keeps the scene alive.",
-    sessionsTitle: "Sessions Archive",
-    sessionsLead: "Crew mixes, live recordings, and collective selections.",
+    navSessions: "SESSIONS",
+    navContact: "TELEGRAM",
+    heroLead:
+      "Underground collective and Martin Audio sound system from Reus. Breakbeat, Jungle, Drum & Bass, Acid, and Tekno since 2015.",
+    heroBtnRig: "SOUND SYSTEM",
+    heroBtnArchive: "EVENT ARCHIVE",
+    heroBtnTelegram: "TELEGRAM GROUP ↗",
+    crewTitle: "Who we are",
+    crewIntro:
+      "Breaking Beats started on October 8, 2015 at El Soterrani in Reus. Over a decade of throwing underground parties, pushing broken beats and bass culture across Tarragona and beyond, and stepping up to our own Martin Audio sound system.",
+    tagFounder: "FOUNDER · 2015",
+    tagCofounder: "DAY ONE",
+    bioPol4nski:
+      "Started the collective at El Soterrani in 2015. Currently focused on original production and 100% hardware live sets with Electribe and PO-33.",
+    bioPardo:
+      "Part of the crew since day one at El Soterrani in 2015. Key behind the decks, organizing nights, and setting up the sound system.",
+    bioBurlo:
+      "Collective resident and core part of the sound system crew, bringing heavy bass pressure and tight selection to every session.",
+    bioSignal:
+      "Broken beats, jungle, and technical rig work — a core pillar of Breaking Beats and the Martin Audio stack.",
+    crewFootnote:
+      "<strong>Shared history:</strong> In the early years <strong>Àlex (DJ Slice)</strong> was also part of the crew before founding his own project, <strong>La Kultural</strong> — always full respect. Huge respect as well to everyone across Reus and Tarragona keeping the underground alive.",
+    rigTitle: "Martin Audio · Blackline H3 + WSX",
+    rigIntro:
+      "A classic British club and rave horn-loaded rig. Built for high efficiency, physical low-end pressure, and crisp mid-high projection indoors and outdoors.",
+    rigCap1: "Breaking Beats Stack · 2× Martin Audio Blackline H3 over 2× WSX folded-horn subs",
+    rigCap2: "Rig prep, flightcases, and crew logistics",
+    h3Desc:
+      "Three-way bi-amplified, fully horn-loaded Hybrid® system. Controlled throw and raw punch tailored for breakbeat, jungle, and tekno.",
+    wsxDesc:
+      "Hyperbolic folded bass horn (2.1m horn path) in birch plywood. Deep, physical sub-bass built to couple tightly beneath the H3 tops.",
+    lblConfig: "CONFIGURATION",
+    h3Config: "3-way bi-amp · Fully horn-loaded",
+    wsxConfig: "Hyperbolic folded bass horn",
+    lblFreq: "RESPONSE",
+    lblPower: "POWER",
+    lblSpl: "SENSITIVITY / SPL",
+    lblDisp: "DISPERSION",
+    lblDim: "BUILD",
+    archiveTitle: "Past events & archive",
+    archiveIntro:
+      "Flyers and snapshots from past nights — from the first El Soterrani session (2015) to Lo Submarino, Sala Golfus, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
+    sessionsTitle: "Crew sessions",
     btnUpload: "+ UPLOAD SESSION",
-    filterAll: "ALL",
-    filterDirect: "DIRECT AUDIO",
-    filterExternal: "EXTERNAL",
-    emptyTitle: "No collective sessions uploaded yet.",
     emptySub:
-      "Crew members can open Booth Admin to upload MP3/WAV/FLAC mixes to Netlify Blobs or link SoundCloud, Mixcloud, and YouTube sets.",
-    btnOpenBooth: "OPEN BOOTH ADMIN",
-    archiveTitle: "Since 08.10.2015",
-    archiveLead:
-      "Flyers, street stickers, booths, and how the collective grew since night one at El Soterrani in Reus.",
-    gal1: "08.10.2015 · First flyer & original logo at El Soterrani (Reus)",
-    gal2: "Breaking Beats street stickers",
-    gal3: "Live booth · Raw sound",
-    contactTitle: "Parties, Collabs & Sound System",
-    contactLead:
-      "Want to book the crew, collaborate on a night, or talk about the Martin Audio rig? Drop a message below or hit Instagram.",
-    lblName: "NAME / CREW",
-    lblEmail: "EMAIL",
-    lblType: "TOPIC",
-    lblDate: "DATE & LOCATION",
-    lblMsg: "MESSAGE",
-    optCrew: "Crew Booking",
-    optRig: "Martin Audio Sound System",
-    optParty: "Collab / Party",
-    optOther: "Other",
-    btnSend: "SEND",
-    adminTitle: "Session Booth",
+      "No crew sessions published yet. Crew members can upload MP3/WAV/FLAC files or paste SoundCloud, Mixcloud, and YouTube links directly here.",
+    btnOpenBooth: "+ UPLOAD FIRST SESSION",
+    contactTitle: "Telegram group & links",
+    contactIntro:
+      "For bookings, collaborations, or inquiries about the Martin Audio sound system, reach out directly through the Breaking Beats Telegram group.",
+    tgLabel: "TELEGRAM GROUP · BREAKING BEATS",
+    adminTitle: "Upload session",
     adminHint:
-      "Crew passcode to upload MP3/WAV/M4A/OGG/FLAC sets to Netlify Blobs or add external mix links.",
+      "Enter the crew passcode to upload MP3/WAV/M4A/OGG/FLAC audio or SoundCloud, Mixcloud, and YouTube links.",
     lblPass: "PASSCODE",
     btnUnlock: "ENTER",
     adminOpen: "BOOTH OPEN",
@@ -268,20 +217,14 @@ const I18N = {
     tabDirect: "DIRECT AUDIO",
     tabExternal: "EXTERNAL LINK",
     dropTitle: "DROP OR PICK AUDIO FILE",
-    dropSub: "MP3 · WAV · M4A · OGG · FLAC",
     lblSessTitle: "TITLE *",
     lblGenre: "STYLE",
     lblArtist: "ARTIST / EVENT",
     lblSessDate: "DATE",
-    lblDur: "DURATION",
-    lblCover: "COVER (OPTIONAL)",
-    lblNotes: "NOTES",
+    lblNotes: "NOTES (OPTIONAL)",
     btnPublish: "PUBLISH SESSION",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSE",
-    sending: "Sending...",
-    sentOk: "Message received.",
-    sentErr: "Failed to send.",
   },
 };
 
@@ -297,7 +240,6 @@ function detectLang() {
 const state = {
   lang: detectLang(),
   sessions: [],
-  filter: "all",
   isAdmin: false,
   adminToken: sessionStorage.getItem("bb_admin_token") || "",
   uploadMode: "upload",
@@ -311,14 +253,17 @@ const $ = (id) => document.getElementById(id);
 
 const els = {
   langSwitch: $("lang-switch"),
-  openAdminBtn: $("open-admin-btn"),
-  adminTriggerLabel: $("admin-trigger-label"),
-  sessionsUploadCta: $("sessions-upload-cta"),
-  emptyOpenAdminBtn: $("empty-open-admin-btn"),
-  filterBar: $("filter-bar"),
+  archiveGrid: $("archive-grid"),
+  lightboxModal: $("lightbox-modal"),
+  lightboxImg: $("lightbox-img"),
+  lightboxCap: $("lightbox-cap"),
+  closeLightbox: $("close-lightbox"),
   sessionsLoading: $("sessions-loading"),
   sessionsGrid: $("sessions-grid"),
   emptyArchive: $("empty-archive"),
+  sessionsUploadCta: $("sessions-upload-cta"),
+  emptyOpenAdminBtn: $("empty-open-admin-btn"),
+  openAdminBtn: $("open-admin-btn"),
   audioDeck: $("audio-deck"),
   audio: $("global-audio"),
   deckLiveDot: $("deck-live-dot"),
@@ -364,19 +309,13 @@ const els = {
   bpmInput: $("session-bpm"),
   venueInput: $("session-venue"),
   dateInput: $("session-date"),
-  durationInput: $("session-duration"),
-  coverFileInput: $("session-cover-file"),
   descInput: $("session-desc"),
-  tracklistInput: $("session-tracklist"),
   uploadProgress: $("upload-progress"),
   uploadProgressLabel: $("upload-progress-label"),
   uploadProgressPct: $("upload-progress-pct"),
   uploadProgressFill: $("upload-progress-fill"),
   uploadError: $("upload-error"),
   publishBtn: $("publish-session-btn"),
-  bookingForm: $("booking-form"),
-  bookingStatus: $("booking-status"),
-  bookingSubmitBtn: $("booking-submit-btn"),
   toastContainer: $("toast-container"),
 };
 
@@ -394,18 +333,14 @@ function applyLang(lang) {
   els.langSwitch.querySelectorAll(".lang-btn").forEach((b) => {
     b.classList.toggle("active", b.dataset.lang === lang);
   });
-
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.dataset.i18n;
-    if (I18N[lang][key] !== undefined) el.textContent = I18N[lang][key];
+    const k = el.dataset.i18n;
+    if (I18N[lang][k] !== undefined) el.textContent = I18N[lang][k];
   });
   document.querySelectorAll("[data-i18n-html]").forEach((el) => {
-    const key = el.dataset.i18nHtml;
-    if (I18N[lang][key] !== undefined) el.innerHTML = I18N[lang][key];
+    const k = el.dataset.i18nHtml;
+    if (I18N[lang][k] !== undefined) el.innerHTML = I18N[lang][k];
   });
-
-  updateAdminUI();
-  renderFilters();
   renderSessions();
 }
 
@@ -414,11 +349,7 @@ function showToast(msg) {
   el.className = "toast";
   el.textContent = msg;
   els.toastContainer.appendChild(el);
-  setTimeout(() => {
-    el.style.opacity = "0";
-    el.style.transition = "opacity 0.2s ease";
-    setTimeout(() => el.remove(), 220);
-  }, 3200);
+  setTimeout(() => el.remove(), 3000);
 }
 
 function formatTime(sec) {
@@ -456,8 +387,8 @@ async function checkAdmin() {
   try {
     const res = await fetch("/api/auth", { headers: authHeaders() });
     if (!res.ok) return;
-    const data = await res.json();
-    state.isAdmin = Boolean(data.authenticated);
+    const d = await res.json();
+    state.isAdmin = Boolean(d.authenticated);
     updateAdminUI();
   } catch {}
 }
@@ -468,42 +399,14 @@ async function fetchSessions() {
   try {
     const res = await fetch("/api/sessions");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    state.sessions = Array.isArray(data.sessions) ? data.sessions : [];
+    const d = await res.json();
+    state.sessions = Array.isArray(d.sessions) ? d.sessions : [];
   } catch {
     state.sessions = [];
   } finally {
     els.sessionsLoading.classList.add("hidden");
-    renderFilters();
     renderSessions();
   }
-}
-
-function renderFilters() {
-  const genres = Array.from(new Set(state.sessions.map((s) => s.genre).filter(Boolean))).slice(0, 5);
-  const items = [
-    { key: "all", label: `${t("filterAll")} (${state.sessions.length})` },
-    { key: "upload", label: t("filterDirect") },
-    { key: "embed", label: t("filterExternal") },
-    ...genres.map((g) => ({ key: `genre:${g}`, label: g })),
-  ];
-  els.filterBar.innerHTML = items
-    .map(
-      (c) =>
-        `<button type="button" class="filter-chip ${state.filter === c.key ? "active" : ""}" data-filter="${escapeHtml(c.key)}">${escapeHtml(c.label)}</button>`
-    )
-    .join("");
-}
-
-function getFiltered() {
-  if (state.filter === "all") return state.sessions;
-  if (state.filter === "upload" || state.filter === "embed") {
-    return state.sessions.filter((s) => s.sourceType === state.filter);
-  }
-  if (state.filter.startsWith("genre:")) {
-    return state.sessions.filter((s) => s.genre === state.filter.slice(6));
-  }
-  return state.sessions;
 }
 
 function renderSessions() {
@@ -512,48 +415,29 @@ function renderSessions() {
     els.emptyArchive.classList.remove("hidden");
     return;
   }
-  els.emptyArchive.classList.add("hidden");
-  const list = getFiltered();
-  if (list.length === 0) {
-    els.sessionsGrid.innerHTML = `<div class="empty-box"><p class="empty-sub">—</p></div>`;
-    return;
-  }
 
-  els.sessionsGrid.innerHTML = list
-    .map((s, idx) => {
-      const n = String(list.length - idx).padStart(2, "0");
+  els.emptyArchive.classList.add("hidden");
+  els.sessionsGrid.innerHTML = state.sessions
+    .map((s) => {
       const cur = state.activeSessionId === s.id;
       const playing = cur && state.isPlaying;
       const dur = s.durationLabel || (s.durationSeconds ? formatTime(s.durationSeconds) : "");
-      const thumb = s.coverUrl
-        ? `<img src="${escapeHtml(s.coverUrl)}" alt="${escapeHtml(s.title)}" loading="lazy" />`
-        : `<span>#${n}</span>`;
-      const tracks =
-        Array.isArray(s.tracklist) && s.tracklist.length > 0
-          ? `<details class="sess-tracks"><summary>TRACKLIST (${s.tracklist.length})</summary><ol>${s.tracklist
-              .map((tr) => `<li>${escapeHtml(tr)}</li>`)
-              .join("")}</ol></details>`
-          : "";
       const del = state.isAdmin
-        ? `<button type="button" class="del-btn" data-delete-id="${escapeHtml(s.id)}">×</button>`
+        ? `<button type="button" class="btn btn-ghost btn-sm" data-delete-id="${escapeHtml(s.id)}">×</button>`
         : "";
-
       return `
-        <div class="sess-row ${cur ? "is-playing" : ""}">
-          <div class="sess-main">
-            <div class="sess-left">
-              <div class="sess-thumb">${thumb}</div>
-              <div style="min-width:0">
-                <h3 class="sess-title">${escapeHtml(s.title)}</h3>
-                <div class="sess-meta">${escapeHtml(s.genre || "Set")}${s.bpm ? ` · ${escapeHtml(s.bpm)} BPM` : ""}${dur ? ` · ${escapeHtml(dur)}` : ""}${s.venue ? ` · ${escapeHtml(s.venue)}` : ""}</div>
-              </div>
+        <div class="session-row ${cur ? "is-playing" : ""}">
+          <div class="session-info">
+            <h3>${escapeHtml(s.title)}</h3>
+            <div class="session-meta">
+              ${escapeHtml(s.genre || "Session")}${s.bpm ? ` · ${escapeHtml(s.bpm)} BPM` : ""}${dur ? ` · ${escapeHtml(dur)}` : ""}${s.venue ? ` · ${escapeHtml(s.venue)}` : ""}${s.recordedAt ? ` · ${escapeHtml(s.recordedAt)}` : ""}
             </div>
-            <div class="sess-actions">
-              <button type="button" class="play-btn" data-play-id="${escapeHtml(s.id)}">${playing ? escapeHtml(t("pause")) : escapeHtml(t("play"))}</button>
-              ${del}
-            </div>
+            ${s.description ? `<p class="session-note">${escapeHtml(s.description)}</p>` : ""}
           </div>
-          ${tracks}
+          <div class="session-actions">
+            <button type="button" class="btn btn-ghost btn-sm" data-play-id="${escapeHtml(s.id)}">${playing ? escapeHtml(t("pause")) : escapeHtml(t("play"))}</button>
+            ${del}
+          </div>
         </div>
       `;
     })
@@ -563,13 +447,14 @@ function renderSessions() {
 function playSession(id) {
   const s = state.sessions.find((x) => x.id === id);
   if (!s) return;
+
   if (s.sourceType === "embed") {
     if (!els.audio.paused) els.audio.pause();
     if (!s.embedSrc) {
       if (s.embedUrl) window.open(s.embedUrl, "_blank", "noopener,noreferrer");
       return;
     }
-    els.embedModalProvider.textContent = (s.embedProvider || "EXTERNAL").toUpperCase();
+    els.embedModalProvider.textContent = (s.embedProvider || "STREAM").toUpperCase();
     els.embedModalTitle.textContent = s.title;
     els.embedFrameContainer.innerHTML = `<iframe src="${escapeHtml(s.embedSrc)}" allow="autoplay; encrypted-media; fullscreen" loading="lazy" title="${escapeHtml(s.title)}"></iframe>`;
     els.embedModal.classList.remove("hidden");
@@ -596,8 +481,7 @@ function playSession(id) {
 
 function updateAdminUI() {
   els.openAdminBtn.classList.toggle("is-unlocked", state.isAdmin);
-  els.adminTriggerLabel.textContent = state.isAdmin ? t("btnBoothOpen") : t("btnBooth");
-  els.sessionsUploadCta.classList.toggle("hidden", !state.isAdmin);
+  els.openAdminBtn.textContent = state.isAdmin ? "CABINA ●" : "CABINA";
   els.adminLoginView.classList.toggle("hidden", state.isAdmin);
   els.adminConsoleView.classList.toggle("hidden", !state.isAdmin);
   renderSessions();
@@ -607,7 +491,7 @@ function openAdmin() {
   els.adminDrawer.classList.remove("hidden");
   els.adminLoginError.classList.add("hidden");
   els.uploadError.classList.add("hidden");
-  if (!state.isAdmin) setTimeout(() => els.adminPasswordInput.focus(), 60);
+  if (!state.isAdmin) setTimeout(() => els.adminPasswordInput.focus(), 50);
 }
 
 function closeAdmin() {
@@ -622,38 +506,26 @@ function setUploadMode(mode) {
   els.embedUrlGroup.classList.toggle("hidden", mode !== "embed");
 }
 
-async function compressCover(file) {
-  const bmp = await createImageBitmap(file);
-  const scale = Math.min(1, 800 / Math.max(bmp.width, bmp.height));
-  const c = document.createElement("canvas");
-  c.width = Math.max(1, Math.round(bmp.width * scale));
-  c.height = Math.max(1, Math.round(bmp.height * scale));
-  c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
-  bmp.close();
-  return new Promise((res, rej) => c.toBlob((b) => (b ? res(b) : rej(new Error("Cover error"))), "image/jpeg", 0.86));
-}
-
 function inspectAudio(file) {
   state.selectedAudioFile = file;
   state.detectedDurationSeconds = null;
   els.audioFileLabel.textContent = file.name;
-  els.audioFileMeta.textContent = `${formatBytes(file.size)}`;
+  els.audioFileMeta.textContent = formatBytes(file.size);
   if (!els.titleInput.value.trim()) {
     els.titleInput.value = file.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim();
   }
   const u = URL.createObjectURL(file);
-  const p = new Audio();
-  p.preload = "metadata";
-  p.onloadedmetadata = () => {
-    if (Number.isFinite(p.duration) && p.duration > 0) {
-      state.detectedDurationSeconds = Math.round(p.duration);
-      els.durationInput.value = formatTime(p.duration);
-      els.audioFileMeta.textContent = `${formatBytes(file.size)} · ${formatTime(p.duration)}`;
+  const a = new Audio();
+  a.preload = "metadata";
+  a.onloadedmetadata = () => {
+    if (Number.isFinite(a.duration) && a.duration > 0) {
+      state.detectedDurationSeconds = Math.round(a.duration);
+      els.audioFileMeta.textContent = `${formatBytes(file.size)} · ${formatTime(a.duration)}`;
     }
     URL.revokeObjectURL(u);
   };
-  p.onerror = () => URL.revokeObjectURL(u);
-  p.src = u;
+  a.onerror = () => URL.revokeObjectURL(u);
+  a.src = u;
 }
 
 function genId() {
@@ -662,19 +534,24 @@ function genId() {
   return `bb-${Date.now().toString(36)}-${Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("")}`;
 }
 
+function setProg(v, lbl = "", pct = 0) {
+  els.uploadProgress.classList.toggle("hidden", !v);
+  if (v) {
+    els.uploadProgressLabel.textContent = lbl;
+    els.uploadProgressPct.textContent = `${pct}%`;
+    els.uploadProgressFill.style.width = `${pct}%`;
+  }
+}
+
 async function handlePublish(e) {
   e.preventDefault();
   els.uploadError.classList.add("hidden");
   const title = els.titleInput.value.trim();
   if (!title) return;
   const id = genId();
-  const tracklist = els.tracklistInput.value.split("\n").map((l) => l.trim()).filter(Boolean);
   els.publishBtn.disabled = true;
 
   try {
-    let hasCover = false;
-    const coverFile = els.coverFileInput.files?.[0];
-
     if (state.uploadMode === "upload") {
       const file = state.selectedAudioFile;
       if (!file) throw new Error("Select an audio file.");
@@ -689,23 +566,10 @@ async function handlePublish(e) {
           body: file.slice(start, end),
         });
         if (!r.ok) throw new Error(`Chunk ${i + 1} failed (${r.status})`);
-        setProg(true, `${formatBytes(end)} / ${formatBytes(file.size)}`, Math.round(((i + 1) / chunks) * 88));
+        setProg(true, `${formatBytes(end)} / ${formatBytes(file.size)}`, Math.round(((i + 1) / chunks) * 90));
       }
-    } else {
-      if (!els.embedUrlInput.value.trim()) throw new Error("Paste a mix URL.");
-      setProg(true, "URL...", 45);
-    }
-
-    if (coverFile) {
-      setProg(true, "Cover...", 92);
-      const comp = await compressCover(coverFile);
-      const cr = await fetch(`/api/upload/${id}/cover`, {
-        method: "PUT",
-        headers: authHeaders({ "Content-Type": "image/jpeg" }),
-        body: comp,
-      });
-      if (!cr.ok) throw new Error("Cover failed");
-      hasCover = true;
+    } else if (!els.embedUrlInput.value.trim()) {
+      throw new Error("Paste a stream URL.");
     }
 
     setProg(true, "Saving...", 96);
@@ -715,13 +579,12 @@ async function handlePublish(e) {
       genre: els.genreInput.value.trim() || "Breakbeat / Jungle",
       bpm: els.bpmInput.value ? Number(els.bpmInput.value) : null,
       venue: els.venueInput.value.trim(),
-      recordedAt: els.dateInput.value || new Date().toISOString().slice(0, 10),
-      durationLabel: els.durationInput.value.trim(),
       durationSeconds: state.detectedDurationSeconds,
+      durationLabel: state.detectedDurationSeconds ? formatTime(state.detectedDurationSeconds) : "",
+      recordedAt: els.dateInput.value || new Date().toISOString().slice(0, 10),
       description: els.descInput.value.trim(),
-      tracklist,
       sourceType: state.uploadMode,
-      hasCover,
+      hasCover: false,
     };
     if (state.uploadMode === "upload") {
       payload.totalSize = state.selectedAudioFile.size;
@@ -745,13 +608,10 @@ async function handlePublish(e) {
     els.uploadForm.reset();
     state.selectedAudioFile = null;
     els.audioFileLabel.textContent = t("dropTitle");
-    els.audioFileMeta.textContent = t("dropSub");
+    els.audioFileMeta.textContent = "MP3 · WAV · M4A · OGG · FLAC";
     els.dateInput.value = new Date().toISOString().slice(0, 10);
     await fetchSessions();
-    setTimeout(() => {
-      setProg(false);
-      closeAdmin();
-    }, 400);
+    setTimeout(() => { setProg(false); closeAdmin(); }, 350);
   } catch (err) {
     els.uploadError.textContent = err.message;
     els.uploadError.classList.remove("hidden");
@@ -761,21 +621,18 @@ async function handlePublish(e) {
   }
 }
 
-function setProg(v, lbl = "", pct = 0) {
-  els.uploadProgress.classList.toggle("hidden", !v);
-  if (v) {
-    els.uploadProgressLabel.textContent = lbl;
-    els.uploadProgressPct.textContent = `${pct}%`;
-    els.uploadProgressFill.style.width = `${pct}%`;
-  }
-}
-
 async function deleteSession(id) {
   const s = state.sessions.find((x) => x.id === id);
   if (!s || !window.confirm(`Delete "${s.title}"?`)) return;
   const r = await fetch(`/api/sessions/${encodeURIComponent(id)}`, { method: "DELETE", headers: authHeaders() });
   if (r.ok) {
-    showToast(`Deleted "${s.title}"`);
+    if (state.activeSessionId === id) {
+      els.audio.pause();
+      els.audio.removeAttribute("src");
+      state.activeSessionId = null;
+      els.audioDeck.classList.add("hidden");
+    }
+    showToast(`"${s.title}" deleted`);
     await fetchSessions();
   }
 }
@@ -789,20 +646,36 @@ function bindEvents() {
     if (b) applyLang(b.dataset.lang);
   });
 
+  // Lightbox
+  els.archiveGrid.addEventListener("click", (e) => {
+    const card = e.target.closest(".arch-card");
+    if (!card) return;
+    els.lightboxImg.src = card.dataset.full;
+    els.lightboxImg.alt = card.dataset.cap || "";
+    els.lightboxCap.textContent = card.dataset.cap || "";
+    els.lightboxModal.classList.remove("hidden");
+  });
+  const closeLb = () => { els.lightboxModal.classList.add("hidden"); els.lightboxImg.src = ""; };
+  els.closeLightbox.addEventListener("click", closeLb);
+  els.lightboxModal.addEventListener("click", (e) => { if (e.target === els.lightboxModal) closeLb(); });
+
+  // Admin & Upload
   els.openAdminBtn.addEventListener("click", openAdmin);
   els.sessionsUploadCta.addEventListener("click", openAdmin);
   els.emptyOpenAdminBtn.addEventListener("click", openAdmin);
   els.closeAdminBtn.addEventListener("click", closeAdmin);
   els.adminDrawer.addEventListener("click", (e) => { if (e.target === els.adminDrawer) closeAdmin(); });
+
   els.closeEmbedModal.addEventListener("click", () => { els.embedModal.classList.add("hidden"); els.embedFrameContainer.innerHTML = ""; });
   els.embedModal.addEventListener("click", (e) => { if (e.target === els.embedModal) { els.embedModal.classList.add("hidden"); els.embedFrameContainer.innerHTML = ""; } });
 
-  els.filterBar.addEventListener("click", (e) => {
-    const c = e.target.closest(".filter-chip");
-    if (!c) return;
-    state.filter = c.dataset.filter;
-    renderFilters();
-    renderSessions();
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeLb();
+      closeAdmin();
+      els.embedModal.classList.add("hidden");
+      els.embedFrameContainer.innerHTML = "";
+    }
   });
 
   els.sessionsGrid.addEventListener("click", (e) => {
@@ -812,6 +685,7 @@ function bindEvents() {
     if (d) deleteSession(d.dataset.deleteId);
   });
 
+  // Audio Deck
   els.deckPlayBtn.addEventListener("click", () => {
     if (!els.audio.src) return;
     if (els.audio.paused) els.audio.play().catch(() => {});
@@ -857,7 +731,7 @@ function bindEvents() {
       if (d.token) { state.adminToken = d.token; sessionStorage.setItem("bb_admin_token", d.token); }
       els.adminPasswordInput.value = "";
       updateAdminUI();
-      showToast(t("adminOpen"));
+      showToast("Cabina OK");
     } catch (err) {
       els.adminLoginError.textContent = err.message;
       els.adminLoginError.classList.remove("hidden");
@@ -881,24 +755,6 @@ function bindEvents() {
   ["dragleave", "drop"].forEach((ev) => els.audioDropzone.addEventListener(ev, (e) => { e.preventDefault(); els.audioDropzone.classList.remove("dragover"); }));
   els.audioDropzone.addEventListener("drop", (e) => { if (e.dataTransfer?.files?.[0]) inspectAudio(e.dataTransfer.files[0]); });
   els.uploadForm.addEventListener("submit", handlePublish);
-
-  els.bookingForm.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    els.bookingSubmitBtn.disabled = true;
-    els.bookingStatus.textContent = t("sending");
-    try {
-      const body = new URLSearchParams(new FormData(els.bookingForm)).toString();
-      const r = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body });
-      if (!r.ok) throw new Error("Failed");
-      els.bookingForm.reset();
-      els.bookingStatus.textContent = t("sentOk");
-      showToast(t("sentOk"));
-    } catch {
-      els.bookingStatus.textContent = t("sentErr");
-    } finally {
-      els.bookingSubmitBtn.disabled = false;
-    }
-  });
 }
 
 bindEvents();

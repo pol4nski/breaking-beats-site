@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Breaking Beats — Reus Sound System Culture</title>
-  <meta name="description" content="Breaking Beats — Col·lectiu underground i Sound System Martin Audio de Reus. Breakbeat · Jungle · Techno · Tribe des del 08.10.2015." />
-  <meta name="theme-color" content="#09090b" />
+  <title>Breaking Beats — Reus Sound System · Martin Audio</title>
+  <meta name="description" content="Breaking Beats — Col·lectiu underground i Sound System Martin Audio (Blackline H3 + WSX) de Reus. Breakbeat, Jungle, DnB i Tekno des del 2015." />
+  <meta name="theme-color" content="#0a0a0c" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,316 +13,351 @@
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Sticky Top Bar -->
+  <!-- Minimal Sticky Topbar -->
   <header class="bb-header">
     <div class="container header-row">
-      <a href="#top" class="bb-brand" aria-label="Breaking Beats Home">
+      <a href="#top" class="bb-brand" aria-label="Breaking Beats">
         <span class="chem-br">Br</span><span class="chem-be">Be</span>
         <span class="bb-brand-text">BREAKING BEATS</span>
       </a>
 
       <nav class="bb-nav" aria-label="Primary">
-        <a href="#rig" data-i18n="navRig">SOUND SYSTEM</a>
         <a href="#crew" data-i18n="navCrew">CREW</a>
-        <a href="#sessions" data-i18n="navSessions">SESSIONS</a>
+        <a href="#rig" data-i18n="navRig">SOUND SYSTEM</a>
         <a href="#archive" data-i18n="navArchive">ARXIU</a>
-        <a href="#contact" data-i18n="navContact">CONTACTE</a>
+        <a href="#sessions" data-i18n="navSessions">SESSIONS</a>
+        <a href="#contact" data-i18n="navContact">TELEGRAM</a>
       </nav>
 
-      <div class="header-right">
-        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn active" data-lang="ca">CA</button>
-          <span>/</span>
-          <button type="button" class="lang-btn" data-lang="es">ES</button>
-          <span>/</span>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
-        <button type="button" class="btn-booth" id="open-admin-btn">
-          <span class="booth-dot" id="admin-status-dot"></span>
-          <span id="admin-trigger-label" data-i18n="btnBooth">CABINA</span>
-        </button>
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="ca">CA</button>
+        <span>/</span>
+        <button type="button" class="lang-btn" data-lang="es">ES</button>
+        <span>/</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Compact Hero -->
     <section class="bb-hero">
       <div class="hero-bg" aria-hidden="true">
         <img src="/images/sticker-wall.jpg" alt="" />
-        <div class="hero-overlay"></div>
+        <div class="hero-scrim"></div>
       </div>
 
       <div class="container hero-inner">
-        <div class="hero-kicker">
-          <span>REUS · TARRAGONA</span>
-          <span>EST. 08.10.2015</span>
-          <span>MARTIN AUDIO RIG</span>
+        <p class="hero-meta">REUS · TARRAGONA · EST. 08.10.2015</p>
+
+        <div class="hero-logo-wrap">
+          <img src="/images/breaking-beats-logo.jpg" alt="Breaking Beats" class="hero-logo" />
         </div>
 
-        <div class="hero-logo-box">
-          <img src="/images/breaking-beats-logo.jpg" alt="Breaking Beats Official Logo" class="hero-logo" />
-        </div>
-
-        <p class="hero-tagline" data-i18n="heroTagline">
-          Col·lectiu underground i cultura de sound system a Reus. Breakbeat, Jungle, Techno i Tribe amb equip propi Martin Audio.
+        <p class="hero-lead" data-i18n="heroLead">
+          Col·lectiu underground i sound system Martin Audio de Reus. Breakbeat, Jungle, Drum &amp; Bass, Acid i Tekno des del 2015.
         </p>
 
-        <div class="hero-actions">
-          <a href="#sessions" class="btn btn-pink" data-i18n="heroBtnSessions">ESCOLTAR SESSIONS</a>
-          <a href="#rig" class="btn btn-cyan" data-i18n="heroBtnRig">VEURE EL SOUND SYSTEM</a>
-          <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">@BREAKINGBEATS_ ↗</a>
+        <div class="hero-links">
+          <a href="#rig" class="btn btn-primary" data-i18n="heroBtnRig">SOUND SYSTEM</a>
+          <a href="#archive" class="btn btn-ghost" data-i18n="heroBtnArchive">ARXIU D'EVENTS</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="heroBtnTelegram">GRUP TELEGRAM ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- Section 01: The Martin Audio Sound System -->
-    <section class="bb-section" id="rig">
+    <!-- 01 // Crew -->
+    <section class="bb-sec" id="crew">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag cyan">01 // SOUND SYSTEM</span>
-          <h2 data-i18n="rigTitle">Equip propi Martin Audio</h2>
-          <p class="sec-lead" data-i18n="rigLead">
-            Un sound system pensat per sonar fort, net i amb pegada. Carregar caixes, cablejar i ajustar la sala fins que els greus es notin de debò.
-          </p>
-        </div>
-
-        <div class="rig-grid">
-          <figure class="rig-photo-main">
-            <img src="/images/martin-audio-stack.jpg" alt="Breaking Beats Martin Audio Sound System Stack" loading="lazy" />
-            <figcaption data-i18n="rigCapMain">Stack Martin Audio · Breaking Beats Sound System</figcaption>
-          </figure>
-
-          <div class="rig-side">
-            <figure class="rig-photo-sub">
-              <img src="/images/rig-prep.jpg" alt="Backstage sound system preparation" loading="lazy" />
-              <figcaption data-i18n="rigCapSub">Muntatge, flightcases i preparació de l'equip</figcaption>
-            </figure>
-
-            <dl class="rig-specs">
-              <div>
-                <dt data-i18n="specSystem">EQUIP</dt>
-                <dd>Martin Audio Sound System</dd>
-              </div>
-              <div>
-                <dt data-i18n="specStyles">ESTILS</dt>
-                <dd>Breakbeat · Jungle · Techno · Tribe · Bass</dd>
-              </div>
-              <div>
-                <dt data-i18n="specOrigin">ORIGEN</dt>
-                <dd>El Soterrani, Reus (08.10.2015)</dd>
-              </div>
-              <div>
-                <dt data-i18n="specMode">FILOSOFIA</dt>
-                <dd data-i18n="specModeVal">Autogestió · Cultura Sound System</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 02: The Crew -->
-    <section class="bb-section bb-section-alt" id="crew">
-      <div class="container">
-        <div class="sec-head">
-          <span class="sec-tag pink">02 // CREW</span>
-          <h2 data-i18n="crewTitle">El col·lectiu</h2>
-          <p class="sec-lead" data-i18n="crewLead">
-            Quatre membres en actiu, moltes nits compartides i un munt d'aprenentatge des d'aquell primer dijous del 2015.
+          <span class="sec-tag pink">01 // CREW</span>
+          <h2 data-i18n="crewTitle">Qui som</h2>
+          <p class="sec-intro" data-i18n="crewIntro">
+            Breaking Beats neix el 8 d'octubre del 2015 a la sala El Soterrani de Reus. Més d'una dècada muntant festes, portant ritmes trencats i bass culture a sales i espais de Tarragona i arreu, i fent el salt cap a un sound system propi Martin Audio.
           </p>
         </div>
 
         <div class="crew-grid">
           <article class="crew-card">
-            <span class="crew-num">01</span>
-            <h3>Pol4nski</h3>
-            <p class="crew-role" data-i18n="rolePol4nski">Fundador · Breakbeat / Techno / Acid</p>
-            <p class="crew-desc" data-i18n="descPol4nski">
-              Impulsor de la idea original el 2015 al Soterrani. Digital, directes amb iPad i 140 BPM com a casa base.
-            </p>
-            <div class="crew-links">
-              <a href="https://pol4nski.netlify.app" target="_blank" rel="noopener noreferrer">Web ↗</a>
-              <a href="https://www.instagram.com/pol4nski/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <div class="crew-top">
+              <h3>Pol4nski</h3>
+              <span class="crew-tag" data-i18n="tagFounder">FUNDADOR · 2015</span>
             </div>
+            <p class="crew-styles">Breaks · Tekno · Acid · Live Hardware</p>
+            <p class="crew-bio" data-i18n="bioPol4nski">
+              Impulsor del col·lectiu des de la primera nit al Soterrani. Actualment enfocat en la producció pròpia i el directe 100% hardware amb Electribe i PO-33.
+            </p>
+            <a href="https://pol4nski.netlify.app" target="_blank" rel="noopener noreferrer" class="crew-link">pol4nski.netlify.app ↗</a>
           </article>
 
           <article class="crew-card">
-            <span class="crew-num">02</span>
-            <h3>El Pardo</h3>
-            <p class="crew-role" data-i18n="rolePardo">Des del dia 1 · Sound System &amp; Selector</p>
-            <p class="crew-desc" data-i18n="descPardo">
-              Present des del primer moment al Soterrani el 2015, empenyent el projecte i les festes des de l'inici.
+            <div class="crew-top">
+              <h3>El Pardo</h3>
+              <span class="crew-tag" data-i18n="tagCofounder">DES DEL DIA 1</span>
+            </div>
+            <p class="crew-styles">Breakbeat · Bass · Sound System</p>
+            <p class="crew-bio" data-i18n="bioPardo">
+              Part del projecte des dels inicis al Soterrani el 2015. Clau en cabina, organització de nits i muntatge de l'equip de so.
             </p>
           </article>
 
           <article class="crew-card">
-            <span class="crew-num">03</span>
-            <h3>Burlo23</h3>
-            <p class="crew-role" data-i18n="roleBurlo">Crew · Resident &amp; Sound System</p>
-            <p class="crew-desc" data-i18n="descBurlo">
-              Energia en cabina i implicació total en l'equip, portant el so del col·lectiu a cada festa.
+            <div class="crew-top">
+              <h3>Burlo23</h3>
+              <span class="crew-tag">CREW</span>
+            </div>
+            <p class="crew-styles">DnB · Ragga Jungle · Hardtek · Sound System</p>
+            <p class="crew-bio" data-i18n="bioBurlo">
+              Resident del col·lectiu i peça fonamental del sound system, portant pressió de greus i selecció directa a cada sessió.
             </p>
           </article>
 
           <article class="crew-card">
-            <span class="crew-num">04</span>
-            <h3>Signal Noise</h3>
-            <p class="crew-role" data-i18n="roleSignal">Èric GBN · Crew &amp; Sound System</p>
-            <p class="crew-desc" data-i18n="descSignal">
-              Ritmes trencats, pressió de greus i part clau de l'equip actual de Breaking Beats.
+            <div class="crew-top">
+              <h3>Signal Noise</h3>
+              <span class="crew-tag">ÈRIC GBN · CREW</span>
+            </div>
+            <p class="crew-styles">DnB · Ragga Jungle · Breakbeat · Sound System</p>
+            <p class="crew-bio" data-i18n="bioSignal">
+              Ritmes trencats, jungle i tècnica d'equip, formant part del nucli actiu que fa girar el col·lectiu i el Martin Audio.
             </p>
           </article>
         </div>
 
-        <div class="crew-note" data-i18n-html="crewNote">
-          <strong>Menció especial:</strong> En els inicis també en va formar part <strong>Àlex (DJ Slice)</strong>, que més endavant va crear el seu propi projecte, <strong>La Kultural</strong> — sempre bon rotllo i respecte. I tot el respecte a la resta de gent i col·lectius de Reus, Tarragona i arreu que fan créixer l'escena cada cap de setmana.
+        <p class="crew-footnote" data-i18n-html="crewFootnote">
+          <strong>Història compartida:</strong> En els primers anys també va formar part del col·lectiu <strong>Àlex (DJ Slice)</strong>, avui al capdavant del projecte <strong>La Kultural</strong> — sempre respecte i bona ona. I reconeixement a tota la gent i col·lectius de Reus i Tarragona que mantenen viva l'escena underground.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 // Martin Audio Sound System -->
+    <section class="bb-sec bb-sec-alt" id="rig">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag cyan">02 // SOUND SYSTEM</span>
+          <h2 data-i18n="rigTitle">Martin Audio · Blackline H3 + WSX</h2>
+          <p class="sec-intro" data-i18n="rigIntro">
+            Un equip britànic clàssic de cultura club i rave, 100% carregat a trompeta. Dissenyat per treballar amb alta eficiència, pressió real de greus i claredat en mitjos i aguts tant en sales com a l'aire lliure.
+          </p>
+        </div>
+
+        <div class="rig-layout">
+          <div class="rig-photos">
+            <figure class="rig-main-fig">
+              <img src="/images/martin-audio-stack.jpg" alt="Martin Audio Blackline H3 tops and WSX folded horn subwoofers stack" loading="lazy" />
+              <figcaption data-i18n="rigCap1">Stack Breaking Beats · 2× Martin Audio Blackline H3 sobre 2× subs folded-horn WSX</figcaption>
+            </figure>
+            <figure class="rig-sub-fig">
+              <img src="/images/rig-prep.jpg" alt="Sound system preparation and flightcases" loading="lazy" />
+              <figcaption data-i18n="rigCap2">Preparació, flightcases i logística d'equip</figcaption>
+            </figure>
+          </div>
+
+          <div class="rig-specs-col">
+            <!-- Tops card -->
+            <div class="spec-card">
+              <div class="spec-head">
+                <span class="spec-badge cyan">TOPS</span>
+                <h3>Martin Audio Blackline H3</h3>
+              </div>
+              <p class="spec-desc" data-i18n="h3Desc">
+                Sistema de 3 vies bi-amplificat, 100% carregat a trompeta (Hybrid®). Projecció controlada i atac directe per a breakbeat, jungle i tekno.
+              </p>
+              <dl class="spec-list">
+                <div><dt data-i18n="lblConfig">CONFIGURACIÓ</dt><dd data-i18n="h3Config">3 vies bi-amp · Fully horn-loaded</dd></div>
+                <div><dt>DRIVERS</dt><dd>15" LF (bobina 4") · 10" MF (phase-ball) · 1" HF</dd></div>
+                <div><dt data-i18n="lblFreq">RESPOSTA</dt><dd>50 Hz – 18 kHz (±3 dB)</dd></div>
+                <div><dt data-i18n="lblPower">POTÈNCIA</dt><dd>750W LF / 300W MF+HF AES (3000W / 1200W pic)</dd></div>
+                <div><dt data-i18n="lblSpl">SENSIBILITAT / SPL</dt><dd>104 dB · 131–133 dB cont. (137–139 dB pic)</dd></div>
+                <div><dt data-i18n="lblDisp">DISPERSIÓ</dt><dd>70° H × 40° V · 8 Ω</dd></div>
+              </dl>
+            </div>
+
+            <!-- Subs card -->
+            <div class="spec-card">
+              <div class="spec-head">
+                <span class="spec-badge pink">SUBS</span>
+                <h3>Martin Audio WSX</h3>
+              </div>
+              <p class="spec-desc" data-i18n="wsxDesc">
+                Subgreu de trompeta plegada hiperbòlica (2,1 m de recorregut acústic) en contraxapat de bedoll. Subgreu físic i profund pensat per treballar en bloc sota els H3.
+              </p>
+              <dl class="spec-list">
+                <div><dt data-i18n="lblConfig">CONFIGURACIÓ</dt><dd data-i18n="wsxConfig">Trompeta plegada hiperbòlica (folded horn)</dd></div>
+                <div><dt>DRIVER</dt><dd>1× 18" (460 mm) llarga excursió · 8 Ω</dd></div>
+                <div><dt data-i18n="lblFreq">RESPOSTA</dt><dd>35 Hz – 150 Hz (±3 dB) · -10 dB @ 28 Hz</dd></div>
+                <div><dt data-i18n="lblPower">POTÈNCIA</dt><dd>1000W AES · 4000W pic</dd></div>
+                <div><dt data-i18n="lblSpl">SENSIBILITAT / SPL</dt><dd>105 dB · 135 dB cont. (141 dB pic)</dd></div>
+                <div><dt data-i18n="lblDim">CONSTRUCCIÓ</dt><dd>1066 × 572 × 936 mm · ~95 kg (bedoll)</dd></div>
+              </dl>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 03: Collective Sessions (Netlify Blobs + Embeds) -->
-    <section class="bb-section" id="sessions">
+    <!-- 03 // Past Events Archive (Cropped Flyers & Photos + Lightbox) -->
+    <section class="bb-sec" id="archive">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag pink">03 // ARXIU</span>
+          <h2 data-i18n="archiveTitle">Events i recorregut</h2>
+          <p class="sec-intro" data-i18n="archiveIntro">
+            Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, Sala Golfus, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.
+          </p>
+        </div>
+
+        <div class="archive-grid" id="archive-grid">
+          <button type="button" class="arch-card" data-full="/images/soterrani-2015.jpg" data-cap="08.10.2015 · Primera nit de Breaking Beats · Sala Soterrani (Reus)">
+            <img src="/images/soterrani-2015.jpg" alt="08.10.2015 Breaking Beats Sala Soterrani Reus" loading="lazy" />
+            <span>08.10.2015 · Soterrani (Reus)</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/vermut-vinyl-1.jpg" data-cap="Back to the Roots · Sessió en vinil al carrer (Reus)">
+            <img src="/images/events/vermut-vinyl-1.jpg" alt="Breaking Beats sessió en vinil al carrer" loading="lazy" />
+            <span>Sessió al carrer · Vinil</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/vermut-vinyl-2.jpg" data-cap="Back to the Roots · Pol4nski i la crew punxant al carrer">
+            <img src="/images/events/vermut-vinyl-2.jpg" alt="Pol4nski i crew punxant en vinil" loading="lazy" />
+            <span>Back to the Roots · Crew</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/resistance-2020.jpg" data-cap="11.01.2020 · We Are The Resistance · 12h Martin Audio Sound System (Mandidextrous UK, Pol4nski, Slice, Acidrats...)">
+            <img src="/images/events/resistance-2020.jpg" alt="We Are The Resistance 11.01.2020 Martin Audio" loading="lazy" />
+            <span>11.01.2020 · We Are The Resistance</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/pull-it-up-submarino.jpg" data-cap="Pull It Up · Lo Submarino de Reus (Burló23, Signal Noise · Morning Sounds x Breaking Beats)">
+            <img src="/images/events/pull-it-up-submarino.jpg" alt="Pull It Up al Submarino Reus" loading="lazy" />
+            <span>Pull It Up · Lo Submarino</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/bass-culture-2019.jpg" data-cap="11.01.2019 · Bass Culture Fest · Lo Submarino de Reus (Pol4nski, GBN, DJ Slice, Hook Town Sound)">
+            <img src="/images/events/bass-culture-2019.jpg" alt="Bass Culture Fest 11.01.2019 Lo Submarino Reus" loading="lazy" />
+            <span>11.01.2019 · Bass Culture Fest</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/golfus-2019.jpg" data-cap="16.02.2019 · Reaktor & Breaking Beats · Sala Golfus, Port Esportiu Tarragona (Slice, Pardo, GBN)">
+            <img src="/images/events/golfus-2019.jpg" alt="Reaktor and Breaking Beats Sala Golfus Tarragona" loading="lazy" />
+            <span>16.02.2019 · Sala Golfus (TGN)</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/picnic-riudoms-2019.jpg" data-cap="16.03.2019 · Picnic Electrònic · Sala Gaudí, Riudoms (Pol4nski, Slice, Pardo, GBN)">
+            <img src="/images/events/picnic-riudoms-2019.jpg" alt="Picnic Electrònic Riudoms 16.03.2019" loading="lazy" />
+            <span>16.03.2019 · Riudoms</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/kintun-2019.jpg" data-cap="22.03.2019 · Kintun Sound · Breaking Beats x Slice">
+            <img src="/images/events/kintun-2019.jpg" alt="Kintun Sound 22.03.2019" loading="lazy" />
+            <span>22.03.2019 · Kintun Sound</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/ofreshk-2019.jpg" data-cap="19.04.2019 · O'Freshk Underground Festival · València (Pol4nski Room 2 · Slice Room 4)">
+            <img src="/images/events/ofreshk-2019.jpg" alt="O'Freshk Underground Festival 2019" loading="lazy" />
+            <span>19.04.2019 · O'Freshk (València)</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/submarino-may-2019.jpg" data-cap="10.05.2019 · DK Brothers · DJ Gale · Sr. Oca · Slice · Pol4nski · Burlo · Lo Submarino Reus">
+            <img src="/images/events/submarino-may-2019.jpg" alt="Lo Submarino Reus 10.05.2019" loading="lazy" />
+            <span>10.05.2019 · Lo Submarino</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/underworld-2020.jpg" data-cap="06.03.2020 · Underworld Squad Party Vol. 1 (Pardo / Burló · Breaking Beats)">
+            <img src="/images/events/underworld-2020.jpg" alt="Underworld Squad Party 06.03.2020" loading="lazy" />
+            <span>06.03.2020 · Underworld Squad</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/bass-musik-2020.jpg" data-cap="12.06.2020 · Bass Musik Party · Connecting KBH, BCN & Sevilla">
+            <img src="/images/events/bass-musik-2020.jpg" alt="Bass Musik Party 12.06.2020" loading="lazy" />
+            <span>12.06.2020 · Bass Musik Party</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/back-in-the-game-2020.jpg" data-cap="14.06.2020 · Back in the Game · Breakbeat x Graffiti (Slice, GBN, Breaking Beats DJ Set)">
+            <img src="/images/events/back-in-the-game-2020.jpg" alt="Back in the Game 14.06.2020" loading="lazy" />
+            <span>14.06.2020 · Back in the Game</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/events/massive-2018.jpg" data-cap="2018 · Breaking Beats is Massive · Sound System (Bassline / Breakbeat / DnB)">
+            <img src="/images/events/massive-2018.jpg" alt="Breaking Beats is Massive 2018" loading="lazy" />
+            <span>2018 · Breaking Beats Massive</span>
+          </button>
+
+          <button type="button" class="arch-card" data-full="/images/pol4nski-dj-bw.jpg" data-cap="Directe en cabina · Breaking Beats">
+            <img src="/images/pol4nski-dj-bw.jpg" alt="Directe en cabina Breaking Beats" loading="lazy" />
+            <span>Cabina · Directe</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // Sessions (Compact Audio Archive) -->
+    <section class="bb-sec bb-sec-alt" id="sessions">
       <div class="container">
         <div class="sec-head sec-head-row">
           <div>
-            <span class="sec-tag cyan">03 // SESSIONS</span>
-            <h2 data-i18n="sessionsTitle">Arxiu de sessions</h2>
-            <p class="sec-lead" data-i18n="sessionsLead">
-              Sets de la crew, gravacions de festes i seleccions directes del col·lectiu.
-            </p>
+            <span class="sec-tag cyan">04 // SESSIONS</span>
+            <h2 data-i18n="sessionsTitle">Sessions de la crew</h2>
           </div>
-          <button type="button" class="btn btn-pink btn-sm hidden" id="sessions-upload-cta" data-i18n="btnUpload">
-            + PUJAR SESSIÓ
-          </button>
-        </div>
-
-        <div class="filter-bar" id="filter-bar" role="tablist">
-          <button type="button" class="filter-chip active" data-filter="all">TOT</button>
-          <button type="button" class="filter-chip" data-filter="upload">ÀUDIO DIRECTE</button>
-          <button type="button" class="filter-chip" data-filter="embed">EXTERN</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="sessions-upload-cta" data-i18n="btnUpload">+ PUJAR SESSIÓ</button>
         </div>
 
         <div class="loading-box" id="sessions-loading">
-          <div class="skel"></div>
           <div class="skel"></div>
         </div>
 
         <div class="sessions-list" id="sessions-grid" aria-live="polite"></div>
 
         <div class="empty-box hidden" id="empty-archive">
-          <p class="empty-title" data-i18n="emptyTitle">Encara no hi ha sessions penjades al col·lectiu.</p>
-          <p class="empty-sub" data-i18n="emptySub">
-            Els membres de la crew podeu entrar a Cabina per pujar MP3/WAV/FLAC directament a Netlify Blobs o enllaçar sessions de SoundCloud, Mixcloud i YouTube.
+          <p data-i18n="emptySub">
+            Encara no hi ha sessions penjades. Els membres de la crew podeu pujar MP3/WAV/FLAC o enllaços de SoundCloud, Mixcloud i YouTube directament des d'aquí.
           </p>
-          <button type="button" class="btn btn-cyan btn-sm" id="empty-open-admin-btn" data-i18n="btnOpenBooth">
-            OBRIR CABINA ADMIN
-          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="empty-open-admin-btn" data-i18n="btnOpenBooth">+ PUJAR PRIMERA SESSIÓ</button>
         </div>
       </div>
     </section>
 
-    <!-- Section 04: Visual Archive -->
-    <section class="bb-section bb-section-alt" id="archive">
+    <!-- 05 // Direct Contact: Telegram Group + Instagram -->
+    <section class="bb-sec" id="contact">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-tag pink">04 // ARXIU</span>
-          <h2 data-i18n="archiveTitle">Des del 08.10.2015</h2>
-          <p class="sec-lead" data-i18n="archiveLead">
-            Cartells, adhesius al carrer, cabines i l'evolució del projecte des de la primera nit al Soterrani de Reus.
-          </p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gal-item">
-            <img src="/images/soterrani-2015.jpg" alt="Breaking Beats first flyer October 8 2015 El Soterrani Reus" loading="lazy" />
-            <figcaption data-i18n="gal1">08.10.2015 · Primer cartell i primer logo al Soterrani (Reus)</figcaption>
-          </figure>
-          <figure class="gal-item">
-            <img src="/images/sticker-wall.jpg" alt="Breaking Beats street sticker wall" loading="lazy" />
-            <figcaption data-i18n="gal2">Adhesius de Breaking Beats al carrer</figcaption>
-          </figure>
-          <figure class="gal-item">
-            <img src="/images/pol4nski-dj-bw.jpg" alt="Live booth session" loading="lazy" />
-            <figcaption data-i18n="gal3">Directe en cabina · So en brut</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 05: Contact & Sound System Bookings (Netlify Forms) -->
-    <section class="bb-section" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <span class="sec-tag cyan">05 // CONTACTE</span>
-          <h2 data-i18n="contactTitle">Festes, col·laboracions i sound system</h2>
-          <p class="sec-lead" data-i18n="contactLead">
-            Si vols muntar una nit, portar el col·lectiu o parlar de l'equip de so, escriu-nos directament per aquí o per Instagram.
-          </p>
-          <div class="contact-links">
-            <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">INSTAGRAM @BREAKINGBEATS_ ↗</a>
-            <a href="https://pol4nski.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">POL4NSKI.NETLIFY.APP ↗</a>
+        <div class="contact-card">
+          <div>
+            <span class="sec-tag pink">05 // CONTACTE</span>
+            <h2 data-i18n="contactTitle">Canal de Telegram i xarxes</h2>
+            <p class="sec-intro" data-i18n="contactIntro">
+              Per a festes, col·laboracions, lloguer o consulta del sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://t.me/pol4nski" target="_blank" rel="noopener noreferrer" class="tg-cta" id="telegram-group-link">
+              <span data-i18n="tgLabel">GRUP DE TELEGRAM · BREAKING BEATS</span>
+              <strong id="telegram-handle">UNIR-SE / ESCRIURE ↗</strong>
+            </a>
+            <div class="social-row">
+              <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">INSTAGRAM @BREAKINGBEATS_ ↗</a>
+              <a href="https://pol4nski.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">POL4NSKI.NETLIFY.APP ↗</a>
+            </div>
           </div>
         </div>
-
-        <form
-          class="bb-form"
-          id="booking-form"
-          name="breaking-beats-contact"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
-          <input type="hidden" name="form-name" value="breaking-beats-contact" />
-          <p class="hidden"><label>Bot: <input name="bot-field" /></label></p>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="bk-name" data-i18n="lblName">NOM / COL·LECTIU</label>
-              <input id="bk-name" name="name" type="text" required placeholder="Nom" />
-            </div>
-            <div class="field">
-              <label for="bk-email" data-i18n="lblEmail">CORREU</label>
-              <input id="bk-email" name="email" type="email" required placeholder="email@domini.cat" />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="bk-type" data-i18n="lblType">MOTIU</label>
-              <select id="bk-type" name="inquiryType">
-                <option value="Booking Crew" data-i18n="optCrew">Booking Col·lectiu</option>
-                <option value="Sound System Martin Audio" data-i18n="optRig">Sound System Martin Audio</option>
-                <option value="Col·laboració / Festa" data-i18n="optParty">Col·laboració / Festa</option>
-                <option value="Altres" data-i18n="optOther">Altres</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="bk-date" data-i18n="lblDate">DATA I LLOC</label>
-              <input id="bk-date" name="eventDetails" type="text" placeholder="Reus / Tarragona / ..." />
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="bk-msg" data-i18n="lblMsg">MISSATGE</label>
-            <textarea id="bk-msg" name="message" rows="4" required placeholder="Explica'ns la idea..."></textarea>
-          </div>
-
-          <div class="form-bottom">
-            <button type="submit" class="btn btn-pink" id="booking-submit-btn" data-i18n="btnSend">ENVIAR</button>
-            <span class="form-status" id="booking-status" role="status"></span>
-          </div>
-        </form>
       </div>
     </section>
   </main>
 
   <footer class="bb-footer">
     <div class="container footer-row">
-      <span>BREAKING BEATS © <span id="footer-year"></span> · REUS SOUND SYSTEM CULTURE</span>
-      <span>EST. 08.10.2015</span>
+      <span>BREAKING BEATS © <span id="footer-year"></span> · REUS · EST. 08.10.2015</span>
+      <button type="button" class="footer-admin" id="open-admin-btn">CABINA</button>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Archive Photos -->
+  <div class="backdrop hidden" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox-box">
+      <button type="button" class="close-btn lightbox-close" id="close-lightbox" aria-label="Close">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-cap"></p>
+    </div>
+  </div>
 
   <!-- Sticky Bottom Audio Deck -->
   <aside class="deck hidden" id="audio-deck" aria-label="Audio Player">
@@ -334,7 +369,7 @@
       <div class="deck-meta">
         <span class="deck-dot" id="deck-live-dot"></span>
         <div class="deck-titles">
-          <strong id="deck-title">No track</strong>
+          <strong id="deck-title">Track</strong>
           <small id="deck-sub">BREAKING BEATS</small>
         </div>
       </div>
@@ -366,27 +401,27 @@
     </div>
   </div>
 
-  <!-- Booth Admin Slide-Over Drawer -->
-  <div class="backdrop backdrop-right hidden" id="admin-drawer" role="dialog" aria-modal="true" aria-labelledby="admin-drawer-title">
-    <div class="drawer-card">
+  <!-- Booth Admin Modal -->
+  <div class="backdrop hidden" id="admin-drawer" role="dialog" aria-modal="true" aria-labelledby="admin-drawer-title">
+    <div class="modal-card modal-studio">
       <div class="modal-head">
         <div>
-          <span class="sec-tag pink">BREAKING BEATS // ADMIN</span>
-          <h3 id="admin-drawer-title" data-i18n="adminTitle">Cabina de sessions</h3>
+          <span class="sec-tag pink">BREAKING BEATS // CABINA</span>
+          <h3 id="admin-drawer-title" data-i18n="adminTitle">Pujar sessió</h3>
         </div>
         <button type="button" class="close-btn" id="close-admin-btn" aria-label="Close">×</button>
       </div>
 
       <div class="drawer-body" id="admin-login-view">
         <p class="drawer-hint" data-i18n="adminHint">
-          Introdueix la contrasenya de la crew per pujar sessions en MP3/WAV/M4A/OGG/FLAC a Netlify Blobs o enllaços externs.
+          Introdueix la contrasenya de la crew per pujar sessions en MP3/WAV/M4A/OGG/FLAC o enllaços de SoundCloud, Mixcloud i YouTube.
         </p>
         <form id="admin-login-form" class="bb-form">
           <div class="field">
             <label for="admin-password-input" data-i18n="lblPass">CONTRASENYA</label>
             <input id="admin-password-input" type="password" autocomplete="current-password" required placeholder="ADMIN_PASSWORD" />
           </div>
-          <button type="submit" class="btn btn-pink btn-full" id="admin-login-submit" data-i18n="btnUnlock">ENTRAR</button>
+          <button type="submit" class="btn btn-primary btn-full" id="admin-login-submit" data-i18n="btnUnlock">ENTRAR</button>
           <p class="form-error hidden" id="admin-login-error" role="alert"></p>
         </form>
       </div>
@@ -412,7 +447,7 @@
                 class="sr-only"
               />
               <strong id="audio-file-label" data-i18n="dropTitle">ARROSSEGA O TRIA L'ÀUDIO</strong>
-              <span id="audio-file-meta" data-i18n="dropSub">MP3 · WAV · M4A · OGG · FLAC</span>
+              <span id="audio-file-meta">MP3 · WAV · M4A · OGG · FLAC</span>
             </label>
           </div>
 
@@ -423,7 +458,7 @@
 
           <div class="field">
             <label for="session-title" data-i18n="lblSessTitle">TÍTOL *</label>
-            <input id="session-title" type="text" required maxlength="120" placeholder="ex. Breaking Beats #01 — Pol4nski b2b Burlo23" />
+            <input id="session-title" type="text" required maxlength="120" placeholder="ex. Breaking Beats #01 — Crew Session" />
           </div>
 
           <div class="form-row">
@@ -432,9 +467,8 @@
               <input id="session-genre" type="text" list="genre-presets" value="Breakbeat / Jungle" maxlength="60" />
               <datalist id="genre-presets">
                 <option value="Breakbeat / Jungle"></option>
-                <option value="Techno / Acid"></option>
-                <option value="Tribe / Free Tekno"></option>
-                <option value="Drum & Bass"></option>
+                <option value="DnB / Ragga Jungle"></option>
+                <option value="Tekno / Acid"></option>
                 <option value="Bassline / UKG"></option>
               </datalist>
             </div>
@@ -455,25 +489,9 @@
             </div>
           </div>
 
-          <div class="form-row">
-            <div class="field">
-              <label for="session-duration" data-i18n="lblDur">DURADA</label>
-              <input id="session-duration" type="text" maxlength="24" placeholder="Auto" />
-            </div>
-            <div class="field">
-              <label for="session-cover-file" data-i18n="lblCover">PORTADA (OPCIONAL)</label>
-              <input id="session-cover-file" type="file" accept="image/jpeg,image/png,image/webp" />
-            </div>
-          </div>
-
           <div class="field">
-            <label for="session-desc" data-i18n="lblNotes">NOTES</label>
-            <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Festa, equip, context..."></textarea>
-          </div>
-
-          <div class="field">
-            <label for="session-tracklist">TRACKLIST</label>
-            <textarea id="session-tracklist" rows="3" placeholder="01. Artist - Track"></textarea>
+            <label for="session-desc" data-i18n="lblNotes">NOTES (OPCIONAL)</label>
+            <input id="session-desc" type="text" maxlength="240" placeholder="Festa, equip, context..." />
           </div>
 
           <div class="upload-progress hidden" id="upload-progress">
@@ -488,7 +506,7 @@
 
           <p class="form-error hidden" id="upload-error" role="alert"></p>
 
-          <button type="submit" class="btn btn-pink btn-full" id="publish-session-btn" data-i18n="btnPublish">PUBLICAR SESSIÓ</button>
+          <button type="submit" class="btn btn-primary btn-full" id="publish-session-btn" data-i18n="btnPublish">PUBLICAR SESSIÓ</button>
         </form>
       </div>
     </div>
