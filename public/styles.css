@@ -522,6 +522,12 @@ img { max-width: 100%; display: block; }
   text-overflow: ellipsis;
 }
 
+.archive-more-wrap {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
 /* Lightbox */
 .lightbox-box {
   position: relative;

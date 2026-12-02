@@ -47,7 +47,9 @@ const I18N = {
     lblDim: "CONSTRUCCIÓ",
     archiveTitle: "Events i recorregut",
     archiveIntro:
-      "Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, Sala Golfus, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
+      "Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
+    btnShowAllArchive: "VEURE TOT L'ARXIU (30)",
+    btnCollapseArchive: "MOSTRAR MENYS",
     sessionsTitle: "Sessions de la crew",
     btnUpload: "+ PUJAR SESSIÓ",
     emptySub:
@@ -122,7 +124,9 @@ const I18N = {
     lblDim: "CONSTRUCCIÓN",
     archiveTitle: "Eventos y recorrido",
     archiveIntro:
-      "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani (2015) hasta Lo Submarino, Sala Golfus, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
+      "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani (2015) hasta Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
+    btnShowAllArchive: "VER TODO EL ARCHIVO (30)",
+    btnCollapseArchive: "MOSTRAR MENOS",
     sessionsTitle: "Sesiones de la crew",
     btnUpload: "+ SUBIR SESIÓN",
     emptySub:
@@ -197,7 +201,9 @@ const I18N = {
     lblDim: "BUILD",
     archiveTitle: "Past events & archive",
     archiveIntro:
-      "Flyers and snapshots from past nights — from the first El Soterrani session (2015) to Lo Submarino, Sala Golfus, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
+      "Flyers and snapshots from past nights — from the first El Soterrani session (2015) to Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
+    btnShowAllArchive: "VIEW FULL ARCHIVE (30)",
+    btnCollapseArchive: "SHOW LESS",
     sessionsTitle: "Crew sessions",
     btnUpload: "+ UPLOAD SESSION",
     emptySub:
@@ -245,6 +251,7 @@ const state = {
   uploadMode: "upload",
   selectedAudioFile: null,
   detectedDurationSeconds: null,
+  archiveExpanded: false,
   activeSessionId: null,
   isPlaying: false,
 };
@@ -254,6 +261,7 @@ const $ = (id) => document.getElementById(id);
 const els = {
   langSwitch: $("lang-switch"),
   archiveGrid: $("archive-grid"),
+  toggleArchiveBtn: $("toggle-archive-btn"),
   lightboxModal: $("lightbox-modal"),
   lightboxImg: $("lightbox-img"),
   lightboxCap: $("lightbox-cap"),
@@ -341,6 +349,9 @@ function applyLang(lang) {
     const k = el.dataset.i18nHtml;
     if (I18N[lang][k] !== undefined) el.innerHTML = I18N[lang][k];
   });
+  if (els.toggleArchiveBtn) {
+    els.toggleArchiveBtn.textContent = state.archiveExpanded ? t("btnCollapseArchive") : t("btnShowAllArchive");
+  }
   renderSessions();
 }
 
@@ -658,6 +669,17 @@ function bindEvents() {
   const closeLb = () => { els.lightboxModal.classList.add("hidden"); els.lightboxImg.src = ""; };
   els.closeLightbox.addEventListener("click", closeLb);
   els.lightboxModal.addEventListener("click", (e) => { if (e.target === els.lightboxModal) closeLb(); });
+
+  // Expand / Collapse Archive
+  if (els.toggleArchiveBtn) {
+    els.toggleArchiveBtn.addEventListener("click", () => {
+      state.archiveExpanded = !state.archiveExpanded;
+      els.archiveGrid.querySelectorAll(".arch-extra").forEach((el) => {
+        el.classList.toggle("hidden", !state.archiveExpanded);
+      });
+      els.toggleArchiveBtn.textContent = state.archiveExpanded ? t("btnCollapseArchive") : t("btnShowAllArchive");
+    });
+  }
 
   // Admin & Upload
   els.openAdminBtn.addEventListener("click", openAdmin);
