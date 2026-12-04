@@ -24,6 +24,7 @@
       <nav class="bb-nav" aria-label="Primary">
         <a href="#crew" data-i18n="navCrew">CREW</a>
         <a href="#rig" data-i18n="navRig">SOUND SYSTEM</a>
+        <a href="#timeline" data-i18n="navTimeline">RECORREGUT</a>
         <a href="#archive" data-i18n="navArchive">ARXIU</a>
         <a href="#sessions" data-i18n="navSessions">SESSIONS</a>
         <a href="#contact" data-i18n="navContact">CONTACTE</a>
@@ -35,6 +36,8 @@
         <button type="button" class="lang-btn" data-lang="es">ES</button>
         <span>/</span>
         <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <span>/</span>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
       </div>
     </div>
   </header>
@@ -211,14 +214,83 @@
       </div>
     </section>
 
-    <!-- 03 // Past Events Archive (Cropped Flyers & Photos + Lightbox) -->
-    <section class="bb-sec" id="archive">
+    <!-- 03 // Timeline -->
+    <section class="bb-sec" id="timeline">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag pink">03 // ARXIU</span>
-          <h2 data-i18n="archiveTitle">Events i recorregut</h2>
+          <span class="sec-tag pink">03 // TIMELINE</span>
+          <h2 data-i18n="tlTitle">Línia del temps</h2>
+          <p class="sec-intro" data-i18n="tlIntro">
+            Fites principals del col·lectiu: de les primeres nits al Soterrani a la compra del sound system Martin Audio i els events més destacats.
+          </p>
+        </div>
+
+        <ol class="timeline-list">
+          <li class="tl-item">
+            <div class="tl-marker"><span class="tl-dot pink-dot"></span><span class="tl-date">08.10.2015</span></div>
+            <div class="tl-card">
+              <span class="tl-kind" data-i18n="tlKindOrigin">ORIGEN</span>
+              <h3 data-i18n="tl1Title">Primera nit a El Soterrani (Reus)</h3>
+              <p data-i18n="tl1Body">Neix Breaking Beats amb la primera festa al Soterrani, el logo original i nits setmanals cada dijous apostant pels ritmes trencats i el bass.</p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-marker"><span class="tl-dot"></span><span class="tl-date">2018</span></div>
+            <div class="tl-card">
+              <span class="tl-kind" data-i18n="tlKindEvents">EVENTS &amp; CARRER</span>
+              <h3 data-i18n="tl2Title">Vermuts electrònics, sales i festivals locals</h3>
+              <p data-i18n="tl2Body">Sessions en vinil i vermuts al Racó de La Palma, Lofi Breaks al Bar Teïna, Parc de la Festa de Reus, Sala Japan, Sarral i AFC Festival a Almoster.</p>
+            </div>
+          </li>
+
+          <li class="tl-item tl-item-highlight">
+            <div class="tl-marker"><span class="tl-dot cyan-dot"></span><span class="tl-date">2019</span></div>
+            <div class="tl-card">
+              <span class="tl-kind cyan" data-i18n="tlKindGear">SOUND SYSTEM &amp; EVENTS</span>
+              <h3 data-i18n="tl3Title">Adquisició del Martin Audio i grans nits</h3>
+              <p data-i18n="tl3Body">El col·lectiu fa el salt a equip propi amb el sound system Martin Audio (Blackline H3 + WSX). Nits clau com Bass Culture Fest i Halloween Warehouse Party a Lo Submarino, Vermut All In a La Palma, Sala Golfus, Riudoms, Almoster i O'Freshk Festival (València).</p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-marker"><span class="tl-dot"></span><span class="tl-date">2020</span></div>
+            <div class="tl-card">
+              <span class="tl-kind" data-i18n="tlKindSound">12H SOUND SYSTEM &amp; CONNEXIONS</span>
+              <h3 data-i18n="tl4Title">We Are The Resistance i edicions en streaming</h3>
+              <p data-i18n="tl4Body">12 hores de Martin Audio Sound System a We Are The Resistance (11.01.2020 amb Mandidextrous UK), Underworld Squad, Back in the Game i connexions internacionals en streaming (Bass Musik Party KBH–BCN–Sevilla i Junglist Fest).</p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-marker"><span class="tl-dot"></span><span class="tl-date">2021 — 2024</span></div>
+            <div class="tl-card">
+              <span class="tl-kind" data-i18n="tlKindCrew">RETORN &amp; POSADA A PUNT</span>
+              <h3 data-i18n="tl5Title">Sessions a Reus i manteniment de l'equip</h3>
+              <p data-i18n="tl5Body">Retorn amb sessions de tardeo a Reus (Macarena), revisió i posada al dia del material de so i consolidació del nucli del col·lectiu.</p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-marker"><span class="tl-dot cyan-dot"></span><span class="tl-date" data-i18n="tlNow">ACTUALITAT</span></div>
+            <div class="tl-card">
+              <span class="tl-kind cyan" data-i18n="tlKindNow">NOVA ETAPA</span>
+              <h3 data-i18n="tl6Title">Reus Sound System Culture</h3>
+              <p data-i18n="tl6Body">Noves cites i col·laboracions com Pull It Up a Lo Submarino de Reus, ampliant el recorregut del col·lectiu i el nostre equip Martin Audio.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 // Past Events Archive (Cropped Flyers & Photos + Lightbox) -->
+    <section class="bb-sec bb-sec-alt" id="archive">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag cyan">04 // ARXIU</span>
+          <h2 data-i18n="archiveTitle">Cartells i fotos</h2>
           <p class="sec-intro" data-i18n="archiveIntro">
-            Cartells i moments d'events passats des de la primera festa al Soterrani (2015) fins a Lo Submarino, Sala Golfus, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.
+            Cartells i moments d'events passats des de la primera festa al Soterrani de Reus (2015) fins a Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.
           </p>
         </div>
 
@@ -382,12 +454,12 @@
       </div>
     </section>
 
-    <!-- 04 // Sessions (Compact Audio Archive) -->
-    <section class="bb-sec bb-sec-alt" id="sessions">
+    <!-- 05 // Sessions (Compact Audio Archive) -->
+    <section class="bb-sec" id="sessions">
       <div class="container">
         <div class="sec-head sec-head-row">
           <div>
-            <span class="sec-tag cyan">04 // SESSIONS</span>
+            <span class="sec-tag pink">05 // SESSIONS</span>
             <h2 data-i18n="sessionsTitle">Sessions de la crew</h2>
           </div>
           <button type="button" class="btn btn-ghost btn-sm" id="sessions-upload-cta" data-i18n="btnUpload">+ PUJAR SESSIÓ</button>
@@ -408,21 +480,21 @@
       </div>
     </section>
 
-    <!-- 05 // Direct Contact: Telegram Group + Instagram -->
-    <section class="bb-sec" id="contact">
+    <!-- 06 // Direct Contact: Telegram Group + Instagram -->
+    <section class="bb-sec bb-sec-alt" id="contact">
       <div class="container">
         <div class="contact-card">
           <div>
-            <span class="sec-tag pink">05 // CONTACTE</span>
-            <h2 data-i18n="contactTitle">Canal de Telegram i xarxes</h2>
+            <span class="sec-tag cyan">06 // CONTACTE</span>
+            <h2 data-i18n="contactTitle">Contacte i xarxes</h2>
             <p class="sec-intro" data-i18n="contactIntro">
-              Per a festes, col·laboracions, lloguer o consulta del sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.
+              Per a festes, col·laboracions o consultes sobre el sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.
             </p>
           </div>
           <div class="contact-actions">
             <a href="https://t.me/pol4nski" target="_blank" rel="noopener noreferrer" class="tg-cta" id="telegram-group-link">
               <span data-i18n="tgLabel">GRUP DE TELEGRAM · BREAKING BEATS</span>
-              <strong id="telegram-handle">UNIR-SE / ESCRIURE ↗</strong>
+              <strong id="telegram-handle" data-i18n="tgCta">UNIR-SE / ESCRIURE ↗</strong>
             </a>
             <div class="social-row">
               <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">INSTAGRAM @BREAKINGBEATS_ ↗</a>

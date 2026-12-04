@@ -5,6 +5,7 @@ const I18N = {
     pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
+    navTimeline: "RECORREGUT",
     navArchive: "ARXIU",
     navSessions: "SESSIONS",
     navContact: "CONTACTE",
@@ -40,7 +41,35 @@ const I18N = {
     lblSpl: "SENSIBILITAT / SPL",
     lblDisp: "DISPERSIÓ",
     lblDim: "CONSTRUCCIÓ",
-    archiveTitle: "Events i recorregut",
+    tlTitle: "Línia del temps",
+    tlIntro:
+      "Fites principals del col·lectiu: de les primeres nits al Soterrani a la compra del sound system Martin Audio i els events més destacats.",
+    tlKindOrigin: "ORIGEN",
+    tl1Title: "Primera nit a El Soterrani (Reus)",
+    tl1Body:
+      "Neix Breaking Beats amb la primera festa al Soterrani, el logo original i nits setmanals cada dijous apostant pels ritmes trencats i el bass.",
+    tlKindEvents: "EVENTS & CARRER",
+    tl2Title: "Vermuts electrònics, sales i festivals locals",
+    tl2Body:
+      "Sessions en vinil i vermuts al Racó de La Palma, Lofi Breaks al Bar Teïna, Parc de la Festa de Reus, Sala Japan, Sarral i AFC Festival a Almoster.",
+    tlKindGear: "SOUND SYSTEM & EVENTS",
+    tl3Title: "Adquisició del Martin Audio i grans nits",
+    tl3Body:
+      "El col·lectiu fa el salt a equip propi amb el sound system Martin Audio (Blackline H3 + WSX). Nits clau com Bass Culture Fest i Halloween Warehouse Party a Lo Submarino, Vermut All In a La Palma, Sala Golfus, Riudoms, Almoster i O'Freshk Festival (València).",
+    tlKindSound: "12H SOUND SYSTEM & CONNEXIONS",
+    tl4Title: "We Are The Resistance i edicions en streaming",
+    tl4Body:
+      "12 hores de Martin Audio Sound System a We Are The Resistance (11.01.2020 amb Mandidextrous UK), Underworld Squad, Back in the Game i connexions internacionals en streaming (Bass Musik Party KBH–BCN–Sevilla i Junglist Fest).",
+    tlKindCrew: "RETORN & POSADA A PUNT",
+    tl5Title: "Sessions a Reus i manteniment de l'equip",
+    tl5Body:
+      "Retorn amb sessions de tardeo a Reus (Macarena), revisió i posada al dia del material de so i consolidació del nucli del col·lectiu.",
+    tlNow: "ACTUALITAT",
+    tlKindNow: "NOVA ETAPA",
+    tl6Title: "Reus Sound System Culture",
+    tl6Body:
+      "Noves cites i col·laboracions com Pull It Up a Lo Submarino de Reus, ampliant el recorregut del col·lectiu i el nostre equip Martin Audio.",
+    archiveTitle: "Cartells i fotos",
     archiveIntro:
       "Cartells i moments d'events passats des de la primera festa al Soterrani de Reus (2015) fins a Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, València i sessions al carrer. Clica qualsevol imatge per ampliar-la.",
     btnShowAllArchive: "VEURE TOT L'ARXIU (30)",
@@ -54,6 +83,7 @@ const I18N = {
     contactIntro:
       "Per a festes, col·laboracions o consultes sobre el sound system Martin Audio, escriu-nos directament al grup de Telegram del col·lectiu.",
     tgLabel: "GRUP DE TELEGRAM · BREAKING BEATS",
+    tgCta: "UNIR-SE / ESCRIURE ↗",
     adminTitle: "Pujar sessió",
     adminHint:
       "Introdueix la contrasenya de la crew per pujar sessions en MP3/WAV/M4A/OGG/FLAC o enllaços de SoundCloud, Mixcloud i YouTube.",
@@ -77,6 +107,7 @@ const I18N = {
     pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
+    navTimeline: "RECORRIDO",
     navArchive: "ARCHIVO",
     navSessions: "SESIONES",
     navContact: "CONTACTO",
@@ -112,7 +143,35 @@ const I18N = {
     lblSpl: "SENSIBILIDAD / SPL",
     lblDisp: "DISPERSIÓN",
     lblDim: "CONSTRUCCIÓN",
-    archiveTitle: "Eventos y recorrido",
+    tlTitle: "Línea del tiempo",
+    tlIntro:
+      "Hitos principales del colectivo: de las primeras noches en El Soterrani a la compra del sound system Martin Audio y los eventos más destacados.",
+    tlKindOrigin: "ORIGEN",
+    tl1Title: "Primera noche en El Soterrani (Reus)",
+    tl1Body:
+      "Nace Breaking Beats con la primera fiesta en El Soterrani, el logo original y noches semanales cada jueves apostando por los ritmos rotos y el bass.",
+    tlKindEvents: "EVENTOS & CALLE",
+    tl2Title: "Vermuts electrónicos, salas y festivales locales",
+    tl2Body:
+      "Sesiones en vinilo y vermuts en El Racó de La Palma, Lofi Breaks en Bar Teïna, Parc de la Festa de Reus, Sala Japan, Sarral y AFC Festival en Almoster.",
+    tlKindGear: "SOUND SYSTEM & EVENTOS",
+    tl3Title: "Adquisición del Martin Audio y grandes noches",
+    tl3Body:
+      "El colectivo da el salto a equipo propio con el sound system Martin Audio (Blackline H3 + WSX). Noches clave como Bass Culture Fest y Halloween Warehouse Party en Lo Submarino, Vermut All In en La Palma, Sala Golfus, Riudoms, Almoster y O'Freshk Festival (Valencia).",
+    tlKindSound: "12H SOUND SYSTEM & CONEXIONES",
+    tl4Title: "We Are The Resistance y ediciones en streaming",
+    tl4Body:
+      "12 horas de Martin Audio Sound System en We Are The Resistance (11.01.2020 con Mandidextrous UK), Underworld Squad, Back in the Game y conexiones internacionales en streaming (Bass Musik Party KBH–BCN–Sevilla y Junglist Fest).",
+    tlKindCrew: "RETORNO & PUESTA A PUNTO",
+    tl5Title: "Sesiones en Reus y mantenimiento del equipo",
+    tl5Body:
+      "Regreso con sesiones de tardeo en Reus (Macarena), revisión y puesta al día del material de sonido y consolidación del núcleo del colectivo.",
+    tlNow: "ACTUALIDAD",
+    tlKindNow: "NUEVA ETAPA",
+    tl6Title: "Reus Sound System Culture",
+    tl6Body:
+      "Nuevas citas y colaboraciones como Pull It Up en Lo Submarino de Reus, ampliando el recorrido del colectivo y nuestro equipo Martin Audio.",
+    archiveTitle: "Carteles y fotos",
     archiveIntro:
       "Carteles y momentos de eventos pasados desde la primera fiesta en El Soterrani de Reus (2015) hasta Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia y sesiones en la calle. Haz clic en cualquier imagen para ampliarla.",
     btnShowAllArchive: "VER TODO EL ARCHIVO (30)",
@@ -126,6 +185,7 @@ const I18N = {
     contactIntro:
       "Para fiestas, colaboraciones o consultas sobre el sound system Martin Audio, escríbenos directamente al grupo de Telegram del colectivo.",
     tgLabel: "GRUPO DE TELEGRAM · BREAKING BEATS",
+    tgCta: "UNIRSE / ESCRIBIR ↗",
     adminTitle: "Subir sesión",
     adminHint:
       "Introduce la contraseña de la crew para subir sesiones en MP3/WAV/M4A/OGG/FLAC o enlaces de SoundCloud, Mixcloud y YouTube.",
@@ -149,6 +209,7 @@ const I18N = {
     pageTitle: "Breaking Beats — Reus Sound System Culture",
     navCrew: "CREW",
     navRig: "SOUND SYSTEM",
+    navTimeline: "TIMELINE",
     navArchive: "ARCHIVE",
     navSessions: "SESSIONS",
     navContact: "CONTACT",
@@ -184,7 +245,35 @@ const I18N = {
     lblSpl: "SENSITIVITY / SPL",
     lblDisp: "DISPERSION",
     lblDim: "BUILD",
-    archiveTitle: "Past events & archive",
+    tlTitle: "Timeline",
+    tlIntro:
+      "Key collective milestones: from the first nights at El Soterrani to acquiring the Martin Audio sound system and standout events.",
+    tlKindOrigin: "ORIGIN",
+    tl1Title: "First night at El Soterrani (Reus)",
+    tl1Body:
+      "Breaking Beats launches at El Soterrani with its original logo and weekly Thursday sessions championing broken beats and bass culture.",
+    tlKindEvents: "EVENTS & STREET",
+    tl2Title: "Electronic vermuts, venues & local festivals",
+    tl2Body:
+      "Outdoor vinyl sessions and daytime parties at El Racó de La Palma, Lofi Breaks at Bar Teïna, Parc de la Festa in Reus, Sala Japan, Sarral, and AFC Festival in Almoster.",
+    tlKindGear: "SOUND SYSTEM & EVENTS",
+    tl3Title: "Acquiring the Martin Audio rig & flagship nights",
+    tl3Body:
+      "Major step up with our own Martin Audio sound system (Blackline H3 + WSX). Standout events including Bass Culture Fest and Halloween Warehouse Party at Lo Submarino, Vermut All In at La Palma, Sala Golfus, Riudoms, Almoster, and O'Freshk Festival (Valencia).",
+    tlKindSound: "12H SOUND SYSTEM & CONNECTIONS",
+    tl4Title: "We Are The Resistance & streamed editions",
+    tl4Body:
+      "12 hours of Martin Audio Sound System at We Are The Resistance (11.01.2020 with Mandidextrous UK), Underworld Squad, Back in the Game, and cross-border livestreams (Bass Musik Party KBH–BCN–Sevilla and Junglist Fest).",
+    tlKindCrew: "RETURN & RIG CARE",
+    tl5Title: "Reus sessions & sound system upkeep",
+    tl5Body:
+      "Return to decks in Reus (Macarena), gear maintenance and tuning, and consolidating the core crew.",
+    tlNow: "NOW",
+    tlKindNow: "NEW CHAPTER",
+    tl6Title: "Reus Sound System Culture",
+    tl6Body:
+      "New nights and collaborations like Pull It Up at Lo Submarino in Reus, pushing the collective and our Martin Audio rig forward.",
+    archiveTitle: "Flyers & photos",
     archiveIntro:
       "Flyers and snapshots from past nights — from the first El Soterrani session in Reus (2015) to Lo Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valencia, and outdoor vinyl sessions. Click any image to enlarge.",
     btnShowAllArchive: "VIEW FULL ARCHIVE (30)",
@@ -198,6 +287,7 @@ const I18N = {
     contactIntro:
       "For bookings, collaborations, or inquiries about the Martin Audio sound system, reach out directly through the Breaking Beats Telegram group.",
     tgLabel: "TELEGRAM GROUP · BREAKING BEATS",
+    tgCta: "JOIN / MESSAGE ↗",
     adminTitle: "Upload session",
     adminHint:
       "Enter the crew passcode to upload MP3/WAV/M4A/OGG/FLAC audio or SoundCloud, Mixcloud, and YouTube links.",
@@ -217,6 +307,108 @@ const I18N = {
     play: "▶ PLAY",
     pause: "PAUSE",
   },
+  fr: {
+    pageTitle: "Breaking Beats — Reus Sound System Culture",
+    navCrew: "CREW",
+    navRig: "SOUND SYSTEM",
+    navTimeline: "PARCOURS",
+    navArchive: "ARCHIVE",
+    navSessions: "SESSIONS",
+    navContact: "CONTACT",
+    heroBtnRig: "SOUND SYSTEM",
+    heroBtnArchive: "ARCHIVE D'ÉVÉNEMENTS",
+    crewTitle: "Qui sommes-nous",
+    crewIntro:
+      "Breaking Beats est né le 8 octobre 2015 au Soterrani de Reus. Plus d'une décennie à organiser des soirées, à porter les rythmes cassés et la culture sound system depuis Reus jusqu'à l'acquisition de notre propre système Martin Audio.",
+    tagFounder: "01 · FONDATEUR · 2015",
+    tagPending: "À COMPLÉTER",
+    bioPol4nski:
+      "Fondateur de Breaking Beats en 2015 au Soterrani de Reus. Plus d'une décennie derrière les platines entre breakbeat, techno, acid et rythmes cassés.",
+    member2Title: "Membre 2 du collectif",
+    member3Title: "Membre 3 du collectif",
+    member4Title: "Membre 4 du collectif",
+    memberPlaceholderStyles: "Styles musicaux · Rôle dans le crew",
+    memberPlaceholderBio:
+      "Espace réservé pour ta fiche : nom d'artiste, photo de profil, courte bio, styles et liens (Instagram, SoundCloud, Telegram, site...).",
+    rigTitle: "Martin Audio · Blackline H3 + WSX",
+    rigIntro:
+      "Un système britannique emblématique de la culture club et rave, 100 % chargé par pavillon. Conçu pour un haut rendement, des basses physiques et une projection nette en salle comme en extérieur.",
+    rigCap1: "Stack Breaking Beats · 2× Martin Audio Blackline H3 sur 2× caissons WSX à pavillon replié",
+    rigCap2: "Le crew Breaking Beats avec le Martin Audio",
+    h3Desc:
+      "Système 3 voies bi-amplifié, intégralement chargé par pavillon (Hybrid®). Portée maîtrisée et attaque directe taillées pour le breakbeat, la jungle et la tekno.",
+    wsxDesc:
+      "Caisson de basses à pavillon hyperbolique replié (2,1 m de trajet acoustique) en bouleau multiplis. Infra profond et physique pensé pour coupler sous les têtes H3.",
+    lblConfig: "CONFIGURATION",
+    h3Config: "3 voies bi-amp · Fully horn-loaded",
+    wsxConfig: "Pavillon hyperbolique replié (folded horn)",
+    lblFreq: "RÉPONSE",
+    lblPower: "PUISSANCE",
+    lblSpl: "SENSIBILITÉ / SPL",
+    lblDisp: "DISPERSION",
+    lblDim: "CONSTRUCTION",
+    tlTitle: "Chronologie",
+    tlIntro:
+      "Les grandes étapes du collectif : des premières nuits au Soterrani à l'achat du sound system Martin Audio et aux soirées marquantes.",
+    tlKindOrigin: "ORIGINE",
+    tl1Title: "Première soirée au Soterrani (Reus)",
+    tl1Body:
+      "Naissance de Breaking Beats au Soterrani avec le logo d'origine et des rendez-vous chaque jeudi dédiés aux rythmes cassés et à la bass culture.",
+    tlKindEvents: "SOIRÉES & RUE",
+    tl2Title: "Vermuts électroniques, clubs et festivals locaux",
+    tl2Body:
+      "Sessions vinyle en extérieur et journées à El Racó de La Palma, Lofi Breaks au Bar Teïna, Parc de la Festa à Reus, Sala Japan, Sarral et AFC Festival à Almoster.",
+    tlKindGear: "SOUND SYSTEM & ÉVÉNEMENTS",
+    tl3Title: "Achat du Martin Audio et nuits phares",
+    tl3Body:
+      "Cap décisif avec notre propre sound system Martin Audio (Blackline H3 + WSX). Soirées marquantes : Bass Culture Fest et Halloween Warehouse Party au Submarino, Vermut All In à La Palma, Sala Golfus, Riudoms, Almoster et O'Freshk Festival (Valence).",
+    tlKindSound: "12H SOUND SYSTEM & CONNEXIONS",
+    tl4Title: "We Are The Resistance et éditions en streaming",
+    tl4Body:
+      "12 heures de Martin Audio Sound System pour We Are The Resistance (11.01.2020 avec Mandidextrous UK), Underworld Squad, Back in the Game et connexions internationales en streaming (Bass Musik Party KBH–BCN–Séville et Junglist Fest).",
+    tlKindCrew: "RETOUR & ENTRETIEN",
+    tl5Title: "Sessions à Reus et maintenance du matériel",
+    tl5Body:
+      "Retour aux platines à Reus (Macarena), révision et réglage du matériel sonore et consolidation du noyau du collectif.",
+    tlNow: "AUJOURD'HUI",
+    tlKindNow: "NOUVELLE ÉTAPE",
+    tl6Title: "Reus Sound System Culture",
+    tl6Body:
+      "Nouveaux rendez-vous et collaborations comme Pull It Up au Submarino de Reus, pour continuer à faire vibrer le collectif et le système Martin Audio.",
+    archiveTitle: "Flyers & photos",
+    archiveIntro:
+      "Flyers et souvenirs des événements passés — de la première soirée au Soterrani de Reus (2015) jusqu'au Submarino, La Palma, Sala Golfus, Almoster, Riudoms, Valence et les sessions vinyle en plein air. Clique sur une image pour l'agrandir.",
+    btnShowAllArchive: "VOIR TOUTE L'ARCHIVE (30)",
+    btnCollapseArchive: "AFFICHER MOINS",
+    sessionsTitle: "Sessions du crew",
+    btnUpload: "+ AJOUTER UN SET",
+    emptySub:
+      "Aucune session publiée pour l'instant. Les membres du crew peuvent ajouter des fichiers MP3/WAV/FLAC ou des liens SoundCloud, Mixcloud et YouTube ici.",
+    btnOpenBooth: "+ AJOUTER UNE PREMIÈRE SESSION",
+    contactTitle: "Contact & réseaux",
+    contactIntro:
+      "Pour des soirées, collaborations ou demandes concernant le sound system Martin Audio, écris-nous directement sur le groupe Telegram du collectif.",
+    tgLabel: "GROUPE TELEGRAM · BREAKING BEATS",
+    tgCta: "REJOINDRE / ÉCRIRE ↗",
+    adminTitle: "Publier une session",
+    adminHint:
+      "Entre le mot de passe du crew pour publier des sessions MP3/WAV/M4A/OGG/FLAC ou des liens SoundCloud, Mixcloud et YouTube.",
+    lblPass: "MOT DE PASSE",
+    btnUnlock: "ENTRER",
+    adminOpen: "CABINE OUVERTE",
+    btnLock: "FERMER",
+    tabDirect: "AUDIO DIRECT",
+    tabExternal: "LIEN EXTERNE",
+    dropTitle: "GLISSE OU CHOISIS L'AUDIO",
+    lblSessTitle: "TITRE *",
+    lblGenre: "STYLE",
+    lblArtist: "ARTISTE / SOIRÉE",
+    lblSessDate: "DATE",
+    lblNotes: "NOTES (OPTIONNEL)",
+    btnPublish: "PUBLIER LA SESSION",
+    play: "▶ PLAY",
+    pause: "PAUSE",
+  },
 };
 
 function detectLang() {
@@ -225,6 +417,7 @@ function detectLang() {
   const nav = (navigator.language || "ca").toLowerCase();
   if (nav.startsWith("es")) return "es";
   if (nav.startsWith("en")) return "en";
+  if (nav.startsWith("fr")) return "fr";
   return "ca";
 }
 
